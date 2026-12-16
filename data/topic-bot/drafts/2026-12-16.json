@@ -4,48 +4,6 @@
   "failed": 0,
   "candidates": [
     {
-      "lang": "es",
-      "intent": "audio",
-      "tool": "free",
-      "title": "Cómo quitar el ruido de fondo y el eco de un video gratis",
-      "slug": "como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-gratis",
-      "keyword": "quitar eco de video gratis",
-      "score": 84,
-      "google": 10,
-      "youtube": 2,
-      "queries": [
-        "quitar eco de video gratis",
-        "quitar eco de video online gratis",
-        "quitar ruido de fondo video gratis",
-        "como quitar el eco de un video gratis",
-        "quitar ruido de fondo video online gratis",
-        "quitar ruido de fondo video gratis online",
-        "como quitar ruido de fondo de un video gratis",
-        "quitar ruido de fondo audio video online gratis"
-      ]
-    },
-    {
-      "lang": "en",
-      "intent": "talking",
-      "tool": "ai",
-      "title": "How to Edit a Talking Head Video Fast with AI",
-      "slug": "how-to-edit-a-talking-head-video-fast-with-ai",
-      "keyword": "ai talking video editor",
-      "score": 78,
-      "google": 8,
-      "youtube": 0,
-      "queries": [
-        "ai talking video editor",
-        "ai talking video maker free",
-        "ai editor talking head video",
-        "talking head video editor ai",
-        "free ai talking video editor",
-        "talking head video editing ai",
-        "vmake ai talking video editor",
-        "vmake ai talking video editor pro"
-      ]
-    },
-    {
       "lang": "en",
       "intent": "audio",
       "tool": null,
@@ -115,9 +73,9 @@
       "title": "Cómo quitar el ruido de fondo y el eco de un video con IA",
       "slug": "como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-con-ia",
       "keyword": "quitar ruido de fondo video ai",
-      "score": 72,
+      "score": 69,
       "google": 6,
-      "youtube": 2,
+      "youtube": 1,
       "queries": [
         "quitar ruido de fondo video ai",
         "ia para quitar ruido de fondo video",
@@ -224,9 +182,40 @@
       "keyword": "como quitar los silencios de un video en capcut",
       "score": 59,
       "google": 1,
-      "youtube": 10,
+      "youtube": 14,
       "queries": [
         "como quitar los silencios de un video en capcut"
+      ]
+    },
+    {
+      "lang": "vi",
+      "intent": "silence",
+      "tool": "capcut",
+      "title": "Cách cắt khoảng lặng và đoạn ngập ngừng trong video trên CapCut",
+      "slug": "cach-cat-khoang-lang-va-doan-ngap-ngung-trong-video-tren-capcut",
+      "keyword": "cắt khoảng lặng trong capcut",
+      "score": 59,
+      "google": 2,
+      "youtube": 3,
+      "queries": [
+        "cắt khoảng lặng trong capcut",
+        "cách cắt khoảng lặng trong capcut"
+      ]
+    },
+    {
+      "lang": "en",
+      "intent": "silence",
+      "tool": "premiere",
+      "title": "How to Cut Silences and Long Pauses from a Video in Premiere Pro",
+      "slug": "how-to-cut-silences-and-long-pauses-from-a-video-in-premiere-pro",
+      "keyword": "remove pauses from video premiere pro",
+      "score": 56,
+      "google": 3,
+      "youtube": 0,
+      "queries": [
+        "remove pauses from video premiere pro",
+        "remove silence from video premiere pro",
+        "how to remove silence from video in premiere pro"
       ]
     }
   ]

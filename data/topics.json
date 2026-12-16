@@ -238,5 +238,25 @@
     "keyword": "ai talking video editor",
     "score": 78,
     "date": "2026-12-16"
+  },
+  {
+    "lang": "en",
+    "slug": "how-to-remove-background-noise-and-echo-from-a-video",
+    "intent": "audio",
+    "tool": null,
+    "title": "How to Remove Background Noise and Echo from a Video",
+    "keyword": "remove echo from video",
+    "score": 78,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "es",
+    "slug": "como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-con-ia",
+    "intent": "audio",
+    "tool": "ai",
+    "title": "Cómo quitar el ruido de fondo y el eco de un video con IA",
+    "keyword": "quitar ruido de fondo video ai",
+    "score": 69,
+    "date": "2026-12-16"
   }
 ]
