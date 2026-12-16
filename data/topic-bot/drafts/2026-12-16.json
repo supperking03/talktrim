@@ -6,34 +6,13 @@
     {
       "lang": "es",
       "intent": "audio",
-      "tool": null,
-      "title": "Cómo quitar el ruido de fondo y el eco de un video",
-      "slug": "como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video",
-      "keyword": "quitar eco video",
-      "score": 93,
-      "google": 12,
-      "youtube": 7,
-      "queries": [
-        "quitar eco video",
-        "como quitar eco de video",
-        "quitar ruido de fondo video",
-        "quitar eco de audio de video",
-        "como quitar ruido de fondo video",
-        "quitar ruido de fondo video canva",
-        "como quitar el eco en una videollamada",
-        "como quitar el eco de un video en canva"
-      ]
-    },
-    {
-      "lang": "es",
-      "intent": "audio",
       "tool": "free",
       "title": "Cómo quitar el ruido de fondo y el eco de un video gratis",
       "slug": "como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-gratis",
       "keyword": "quitar eco de video gratis",
-      "score": 90,
+      "score": 84,
       "google": 10,
-      "youtube": 4,
+      "youtube": 2,
       "queries": [
         "quitar eco de video gratis",
         "quitar eco de video online gratis",
@@ -43,27 +22,6 @@
         "quitar ruido de fondo video gratis online",
         "como quitar ruido de fondo de un video gratis",
         "quitar ruido de fondo audio video online gratis"
-      ]
-    },
-    {
-      "lang": "es",
-      "intent": "jumpcut",
-      "tool": null,
-      "title": "Cómo hacer jump cuts en un video hablando a cámara",
-      "slug": "como-hacer-jump-cuts-en-un-video-hablando-a-camara",
-      "keyword": "jump cut video",
-      "score": 87,
-      "google": 8,
-      "youtube": 3,
-      "queries": [
-        "jump cut video",
-        "jump cut video app",
-        "jump cut video editor",
-        "jump cut video example",
-        "jump cut video editing",
-        "jump cut video meaning",
-        "jump cut video transition",
-        "video jump cut definition"
       ]
     },
     {
@@ -152,44 +110,6 @@
     },
     {
       "lang": "es",
-      "intent": "captions",
-      "tool": null,
-      "title": "Cómo poner subtítulos palabra por palabra a un video hablado",
-      "slug": "como-poner-subtitulos-palabra-por-palabra-a-un-video-hablado",
-      "keyword": "subtitulos automaticos video",
-      "score": 78,
-      "google": 10,
-      "youtube": 0,
-      "queries": [
-        "subtitulos automaticos video",
-        "subtitulos palabra por palabra",
-        "subtitulos automaticos video canva",
-        "subtitulos automaticos videos largos",
-        "generar subtitulos automaticos video",
-        "subtitulos palabra por palabra inshot",
-        "como hacer subtitulos palabra por palabra",
-        "subtitulos automaticos palabra por palabra"
-      ]
-    },
-    {
-      "lang": "es",
-      "intent": "audio",
-      "tool": "capcut",
-      "title": "Cómo quitar el ruido de fondo y el eco de un video en CapCut",
-      "slug": "como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-en-capcut",
-      "keyword": "quitar ruido de fondo video capcut",
-      "score": 77,
-      "google": 4,
-      "youtube": 6,
-      "queries": [
-        "quitar ruido de fondo video capcut",
-        "como quitar el eco de un video en capcut",
-        "como quitar ruido de fondo de un video en capcut",
-        "como quitar el ruido de fondo de un video en capcut gratis"
-      ]
-    },
-    {
-      "lang": "es",
       "intent": "audio",
       "tool": "ai",
       "title": "Cómo quitar el ruido de fondo y el eco de un video con IA",
@@ -205,23 +125,6 @@
         "quitar ruido de fondo de un video ia gratis",
         "quitar ruido de fondo de un video con ia gratis",
         "ia para quitar ruido de fondo de un video gratis"
-      ]
-    },
-    {
-      "lang": "es",
-      "intent": "silence",
-      "tool": null,
-      "title": "Cómo cortar los silencios y las pausas largas de un video",
-      "slug": "como-cortar-los-silencios-y-las-pausas-largas-de-un-video",
-      "keyword": "cortar silencios video",
-      "score": 69,
-      "google": 4,
-      "youtube": 5,
-      "queries": [
-        "cortar silencios video",
-        "eliminar pausas de video",
-        "quitar silencios de un video",
-        "como quitar silencios en un video"
       ]
     },
     {
@@ -299,6 +202,20 @@
       ]
     },
     {
+      "lang": "en",
+      "intent": "filler",
+      "tool": "premiere",
+      "title": "How to Remove Filler Words (Um, Uh) from a Video in Premiere Pro",
+      "slug": "how-to-remove-filler-words-um-uh-from-a-video-in-premiere-pro",
+      "keyword": "remove filler words from video premiere pro",
+      "score": 59,
+      "google": 1,
+      "youtube": 5,
+      "queries": [
+        "remove filler words from video premiere pro"
+      ]
+    },
+    {
       "lang": "es",
       "intent": "silence",
       "tool": "capcut",
@@ -307,370 +224,9 @@
       "keyword": "como quitar los silencios de un video en capcut",
       "score": 59,
       "google": 1,
-      "youtube": 14,
+      "youtube": 10,
       "queries": [
         "como quitar los silencios de un video en capcut"
-      ]
-    },
-    {
-      "lang": "vi",
-      "intent": "silence",
-      "tool": "capcut",
-      "title": "Cách cắt khoảng lặng và đoạn ngập ngừng trong video trên CapCut",
-      "slug": "cach-cat-khoang-lang-va-doan-ngap-ngung-trong-video-tren-capcut",
-      "keyword": "cắt khoảng lặng trong capcut",
-      "score": 59,
-      "google": 2,
-      "youtube": 3,
-      "queries": [
-        "cắt khoảng lặng trong capcut",
-        "cách cắt khoảng lặng trong capcut"
-      ]
-    },
-    {
-      "lang": "en",
-      "intent": "captions",
-      "tool": null,
-      "title": "How to Add Word-by-Word Captions to a Talking Video",
-      "slug": "how-to-add-word-by-word-captions-to-a-talking-video",
-      "keyword": "word by word captions",
-      "score": 57,
-      "google": 4,
-      "youtube": 1,
-      "queries": [
-        "word by word captions",
-        "how to use captions in word",
-        "how to create a caption in word",
-        "how to add word by word captions"
-      ]
-    },
-    {
-      "lang": "vi",
-      "intent": "audio",
-      "tool": "free",
-      "title": "Cách lọc tạp âm và tiếng vang trong video miễn phí",
-      "slug": "cach-loc-tap-am-va-tieng-vang-trong-video-mien-phi",
-      "keyword": "lọc tạp âm video free",
-      "score": 57,
-      "google": 4,
-      "youtube": 1,
-      "queries": [
-        "lọc tạp âm video free",
-        "cách lọc tạp âm video miễn phí",
-        "lọc tạp âm video online miễn phí",
-        "lọc tạp âm video trên điện thoại miễn phí"
-      ]
-    },
-    {
-      "lang": "en",
-      "intent": "filler",
-      "tool": "capcut",
-      "title": "How to Remove Filler Words (Um, Uh) from a Video in CapCut",
-      "slug": "how-to-remove-filler-words-um-uh-from-a-video-in-capcut",
-      "keyword": "remove filler words from video capcut",
-      "score": 56,
-      "google": 1,
-      "youtube": 4,
-      "queries": [
-        "remove filler words from video capcut"
-      ]
-    },
-    {
-      "lang": "en",
-      "intent": "filler",
-      "tool": "premiere",
-      "title": "How to Remove Filler Words (Um, Uh) from a Video in Premiere Pro",
-      "slug": "how-to-remove-filler-words-um-uh-from-a-video-in-premiere-pro",
-      "keyword": "remove filler words from video premiere pro",
-      "score": 56,
-      "google": 1,
-      "youtube": 4,
-      "queries": [
-        "remove filler words from video premiere pro"
-      ]
-    },
-    {
-      "lang": "en",
-      "intent": "silence",
-      "tool": "premiere",
-      "title": "How to Cut Silences and Long Pauses from a Video in Premiere Pro",
-      "slug": "how-to-cut-silences-and-long-pauses-from-a-video-in-premiere-pro",
-      "keyword": "remove pauses from video premiere pro",
-      "score": 56,
-      "google": 3,
-      "youtube": 0,
-      "queries": [
-        "remove pauses from video premiere pro",
-        "remove silence from video premiere pro",
-        "how to remove silence from video in premiere pro"
-      ]
-    },
-    {
-      "lang": "en",
-      "intent": "audio",
-      "tool": "premiere",
-      "title": "How to Remove Background Noise and Echo from a Video in Premiere Pro",
-      "slug": "how-to-remove-background-noise-and-echo-from-a-video-in-premiere-pro",
-      "keyword": "remove echo from video premiere pro",
-      "score": 56,
-      "google": 3,
-      "youtube": 0,
-      "queries": [
-        "remove echo from video premiere pro",
-        "how to remove echo from video in premiere pro",
-        "how to remove background noise from video in premiere pro"
-      ]
-    },
-    {
-      "lang": "en",
-      "intent": "audio",
-      "tool": "davinci",
-      "title": "How to Remove Background Noise and Echo from a Video in DaVinci Resolve",
-      "slug": "how-to-remove-background-noise-and-echo-from-a-video-in-davinci-resolve",
-      "keyword": "remove echo from video davinci resolve",
-      "score": 56,
-      "google": 3,
-      "youtube": 0,
-      "queries": [
-        "remove echo from video davinci resolve",
-        "how to remove echo from video in davinci resolve",
-        "how to remove background noise from video davinci resolve"
-      ]
-    },
-    {
-      "lang": "es",
-      "intent": "captions",
-      "tool": "premiere",
-      "title": "Cómo poner subtítulos palabra por palabra a un video hablado en Premiere Pro",
-      "slug": "como-poner-subtitulos-palabra-por-palabra-a-un-video-hablado-en-premiere-pro",
-      "keyword": "subtitulos palabra por palabra premiere",
-      "score": 56,
-      "google": 3,
-      "youtube": 0,
-      "queries": [
-        "subtitulos palabra por palabra premiere",
-        "como hacer subtitulos palabra por palabra en premiere",
-        "como poner subtitulos automaticos a un video en premiere"
-      ]
-    },
-    {
-      "lang": "es",
-      "intent": "audio",
-      "tool": "premiere",
-      "title": "Cómo quitar el ruido de fondo y el eco de un video en Premiere Pro",
-      "slug": "como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-en-premiere-pro",
-      "keyword": "quitar ruido de fondo video premiere",
-      "score": 56,
-      "google": 3,
-      "youtube": 0,
-      "queries": [
-        "quitar ruido de fondo video premiere",
-        "como quitar el eco de un video en premiere",
-        "como quitar ruido de fondo de un video premiere"
-      ]
-    },
-    {
-      "lang": "vi",
-      "intent": "captions",
-      "tool": "capcut",
-      "title": "Cách thêm phụ đề chạy theo từng chữ cho video trên CapCut",
-      "slug": "cach-them-phu-de-chay-theo-tung-chu-cho-video-tren-capcut",
-      "keyword": "tạo phụ đề tự động video capcut",
-      "score": 56,
-      "google": 3,
-      "youtube": 0,
-      "queries": [
-        "tạo phụ đề tự động video capcut",
-        "cách tạo phụ đề tự động cho video capcut",
-        "cách tạo phụ đề tự động cho video trên capcut"
-      ]
-    },
-    {
-      "lang": "es",
-      "intent": "captions",
-      "tool": "free",
-      "title": "Cómo poner subtítulos palabra por palabra a un video hablado gratis",
-      "slug": "como-poner-subtitulos-palabra-por-palabra-a-un-video-hablado-gratis",
-      "keyword": "subtitulos automaticos video gratis",
-      "score": 54,
-      "google": 4,
-      "youtube": 0,
-      "queries": [
-        "subtitulos automaticos video gratis",
-        "subtitulos automaticos video online gratis",
-        "como poner subtitulos automaticos a un video gratis",
-        "poner subtitulos automaticos a un video gratis sin marca de agua"
-      ]
-    },
-    {
-      "lang": "en",
-      "intent": "talking",
-      "tool": "capcut",
-      "title": "How to Edit a Talking Head Video Fast in CapCut",
-      "slug": "how-to-edit-a-talking-head-video-fast-in-capcut",
-      "keyword": "talking head video editing capcut",
-      "score": 50,
-      "google": 2,
-      "youtube": 0,
-      "queries": [
-        "talking head video editing capcut",
-        "how to edit talking head videos in capcut"
-      ]
-    },
-    {
-      "lang": "es",
-      "intent": "captions",
-      "tool": "youtube",
-      "title": "Cómo poner subtítulos palabra por palabra a un video hablado para YouTube",
-      "slug": "como-poner-subtitulos-palabra-por-palabra-a-un-video-hablado-para-youtube",
-      "keyword": "subtitulos automaticos video youtube",
-      "score": 50,
-      "google": 2,
-      "youtube": 0,
-      "queries": [
-        "subtitulos automaticos video youtube",
-        "como agregar subtitulos automaticos a un video de youtube"
-      ]
-    },
-    {
-      "lang": "es",
-      "intent": "audio",
-      "tool": "iphone",
-      "title": "Cómo quitar el ruido de fondo y el eco de un video en iPhone",
-      "slug": "como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-en-iphone",
-      "keyword": "quitar ruido de fondo video iphone",
-      "score": 50,
-      "google": 2,
-      "youtube": 0,
-      "queries": [
-        "quitar ruido de fondo video iphone",
-        "como quitar ruido de fondo video iphone"
-      ]
-    },
-    {
-      "lang": "es",
-      "intent": "audio",
-      "tool": "tiktok",
-      "title": "Cómo quitar el ruido de fondo y el eco de un video para TikTok",
-      "slug": "como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-para-tiktok",
-      "keyword": "como quitar ruido de fondo de un video en tiktok",
-      "score": 50,
-      "google": 1,
-      "youtube": 2,
-      "queries": [
-        "como quitar ruido de fondo de un video en tiktok"
-      ]
-    },
-    {
-      "lang": "en",
-      "intent": "stumble",
-      "tool": null,
-      "title": "How to Remove Mistakes and Repeated Words from a Video",
-      "slug": "how-to-remove-mistakes-and-repeated-words-from-a-video",
-      "keyword": "fix stutter video",
-      "score": 48,
-      "google": 3,
-      "youtube": 0,
-      "queries": [
-        "fix stutter video",
-        "remove stutter from video",
-        "how to remove stutter from video"
-      ]
-    },
-    {
-      "lang": "es",
-      "intent": "audio",
-      "tool": "online",
-      "title": "Cómo quitar el ruido de fondo y el eco de un video sin subir el video",
-      "slug": "como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-sin-subir-el-video",
-      "keyword": "quitar eco video online",
-      "score": 48,
-      "google": 3,
-      "youtube": 0,
-      "queries": [
-        "quitar eco video online",
-        "quitar ruido de fondo video online",
-        "como quitar ruido de fondo de un video online"
-      ]
-    },
-    {
-      "lang": "en",
-      "intent": "jumpcut",
-      "tool": "capcut",
-      "title": "How to Make Jump Cuts in a Talking Video in CapCut",
-      "slug": "how-to-make-jump-cuts-in-a-talking-video-in-capcut",
-      "keyword": "auto jump cut capcut",
-      "score": 47,
-      "google": 1,
-      "youtube": 1,
-      "queries": [
-        "auto jump cut capcut"
-      ]
-    },
-    {
-      "lang": "es",
-      "intent": "silence",
-      "tool": "premiere",
-      "title": "Cómo cortar los silencios y las pausas largas de un video en Premiere Pro",
-      "slug": "como-cortar-los-silencios-y-las-pausas-largas-de-un-video-en-premiere-pro",
-      "keyword": "Cómo cortar los silencios y las pausas largas de un video en Premiere Pro",
-      "score": 47,
-      "google": 0,
-      "youtube": 3,
-      "queries": []
-    },
-    {
-      "lang": "en",
-      "intent": "filler",
-      "tool": "ai",
-      "title": "How to Remove Filler Words (Um, Uh) from a Video with AI",
-      "slug": "how-to-remove-filler-words-um-uh-from-a-video-with-ai",
-      "keyword": "ai remove filler words from video",
-      "score": 45,
-      "google": 1,
-      "youtube": 3,
-      "queries": [
-        "ai remove filler words from video"
-      ]
-    },
-    {
-      "lang": "en",
-      "intent": "jumpcut",
-      "tool": null,
-      "title": "How to Make Jump Cuts in a Talking Video",
-      "slug": "how-to-make-jump-cuts-in-a-talking-video",
-      "keyword": "How to Make Jump Cuts in a Talking Video",
-      "score": 45,
-      "google": 0,
-      "youtube": 11,
-      "queries": []
-    },
-    {
-      "lang": "en",
-      "intent": "silence",
-      "tool": "davinci",
-      "title": "How to Cut Silences and Long Pauses from a Video in DaVinci Resolve",
-      "slug": "how-to-cut-silences-and-long-pauses-from-a-video-in-davinci-resolve",
-      "keyword": "how to remove silence from video in davinci resolve",
-      "score": 44,
-      "google": 1,
-      "youtube": 0,
-      "queries": [
-        "how to remove silence from video in davinci resolve"
-      ]
-    },
-    {
-      "lang": "en",
-      "intent": "silence",
-      "tool": "iphone",
-      "title": "How to Cut Silences and Long Pauses from a Video on iPhone",
-      "slug": "how-to-cut-silences-and-long-pauses-from-a-video-on-iphone",
-      "keyword": "remove pause button iphone video",
-      "score": 44,
-      "google": 1,
-      "youtube": 0,
-      "queries": [
-        "remove pause button iphone video"
       ]
     }
   ]

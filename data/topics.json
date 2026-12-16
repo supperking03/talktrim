@@ -218,5 +218,25 @@
     "keyword": "editar video hablando a cámara",
     "score": 0,
     "date": "2026-12-16"
+  },
+  {
+    "lang": "es",
+    "slug": "como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-gratis",
+    "intent": "audio",
+    "tool": "free",
+    "title": "Cómo quitar el ruido de fondo y el eco de un video gratis",
+    "keyword": "quitar eco de video gratis",
+    "score": 84,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "en",
+    "slug": "how-to-edit-a-talking-head-video-fast-with-ai",
+    "intent": "talking",
+    "tool": "ai",
+    "title": "How to Edit a Talking Head Video Fast with AI",
+    "keyword": "ai talking video editor",
+    "score": 78,
+    "date": "2026-12-16"
   }
 ]
