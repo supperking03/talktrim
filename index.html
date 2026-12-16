@@ -3,25 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TalkTrim | AI Video Trimmer for Talking Videos</title>
+<title>TalkTrim | AI Video Trimmer: Cut Ums, Pauses &amp; Stumbles</title>
 <meta name="description" content="TalkTrim cuts the silences, filler words (um, uh) and stumbles from your talking videos in one tap, right on your iPhone. Edit by text, studio sound, auto captions.">
-<link rel="canonical" href="https://talk-trim.com/">
+<link rel="canonical" href="https://talk-trim.com/en/">
 <link rel="alternate" hreflang="en" href="https://talk-trim.com/en/">
+<link rel="alternate" hreflang="es" href="https://talk-trim.com/es/">
 <link rel="alternate" hreflang="vi-VN" href="https://talk-trim.com/vi/">
 <link rel="alternate" hreflang="x-default" href="https://talk-trim.com/en/">
 <link rel="icon" href="/assets/icon.png" type="image/png">
 <meta property="og:title" content="TalkTrim | AI Video Trimmer: Cut Ums, Pauses &amp; Stumbles">
 <meta property="og:description" content="TalkTrim cuts the silences, filler words (um, uh) and stumbles from your talking videos in one tap, right on your iPhone. Edit by text, studio sound, auto captions.">
 <meta property="og:image" content="https://talk-trim.com/assets/og.png">
-<link rel="stylesheet" href="/assets/site.css?v=20261216">
+<link rel="stylesheet" href="/assets/site.css?v=20261216c">
 <script>
   (function () {
     if (new URLSearchParams(location.search).has('no_redirect')) return;
     var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
-    var tz = '';
-    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
-    var vi = tz === 'Asia/Ho_Chi_Minh' || tz === 'Asia/Saigon' || langs.some(function (l) { return /^vi\b/i.test(l); });
-    location.replace(vi ? '/vi/' : '/en/');
+    var first = (langs[0] || '').toLowerCase();
+    var target = '/en/';
+    if (/^es\b/.test(first)) target = '/es/';
+    else if (/^vi\b/.test(first)) target = '/vi/';
+    location.replace(target);
   })();
 </script>
 </head>
@@ -29,9 +31,10 @@
 <main class="narrow chooser">
   <a class="brand" href="/en/"><img src="/assets/icon.png" alt="" width="48" height="48"><span>TalkTrim</span></a>
   <h1 class="page-title">Choose your language</h1>
-  <div class="cards two">
-    <a class="card guide" href="/en/"><h3>English</h3><span class="read">talk-trim.com/en →</span></a>
-    <a class="card guide" href="/vi/"><h3>Tiếng Việt</h3><span class="read">talk-trim.com/vi →</span></a>
+  <div class="cards guides">
+    <a class="card guide" href="/en/" hreflang="en"><h3>English</h3><span class="read">talk-trim.com/en →</span></a>
+    <a class="card guide" href="/es/" hreflang="es"><h3>Español</h3><span class="read">talk-trim.com/es →</span></a>
+    <a class="card guide" href="/vi/" hreflang="vi-VN"><h3>Tiếng Việt</h3><span class="read">talk-trim.com/vi →</span></a>
   </div>
 </main>
 </body>

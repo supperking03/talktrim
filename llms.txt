@@ -4,25 +4,33 @@
 
 ## App
 - Platform: iPhone (iOS). No Android version.
-- What it does: cuts silences, filler words (um, uh) and stumbles (false starts, repeated words) from talking videos in one tap; edit by text (tap a word to restore it); studio sound (noise and echo removal, clearer voice, even volume); word-by-word auto captions; smooth cuts (short dissolve).
+- What it does: cuts silences, filler words (um, uh) and stumbles (false starts, repeated words) from talking videos in one tap; edit by text (tap a word to restore it); studio sound (noise and echo removal, clearer voice, even volume, natural pace); word-by-word auto captions; smooth cuts (short dissolve).
 - Privacy: the speech model runs on the iPhone; videos are never uploaded.
 - Languages: hears 99 languages; filler words tuned for English and Spanish.
 
 ## Pages
 - [Home (English)](https://talk-trim.com/en/)
+- [Inicio (Español)](https://talk-trim.com/es/)
 - [Trang chủ (Tiếng Việt)](https://talk-trim.com/vi/)
 - [Support](https://talk-trim.com/support/)
 - [Privacy Policy](https://talk-trim.com/privacy/)
 
 ## Guides
 - [How to Remove Filler Words (Um, Uh) from a Video](https://talk-trim.com/en/guides/how-to-remove-filler-words-um-uh-from-a-video.html)
-- [Cách lọc tạp âm và tiếng vang trong video](https://talk-trim.com/vi/guides/cach-loc-tap-am-va-tieng-vang-trong-video.html)
 - [How to Cut Silences and Long Pauses from a Video](https://talk-trim.com/en/guides/how-to-cut-silences-and-long-pauses-from-a-video.html)
 - [How to Add Word-by-Word Captions to a Talking Video in CapCut](https://talk-trim.com/en/guides/how-to-add-word-by-word-captions-to-a-talking-video-in-capcut.html)
 - [How to Remove Background Noise and Echo from a Video on iPhone](https://talk-trim.com/en/guides/how-to-remove-background-noise-and-echo-from-a-video-on-iphone.html)
 - [How to Remove Background Noise and Echo from a Video in CapCut](https://talk-trim.com/en/guides/how-to-remove-background-noise-and-echo-from-a-video-in-capcut.html)
 - [How to Cut Silences and Long Pauses from a Video in CapCut](https://talk-trim.com/en/guides/how-to-cut-silences-and-long-pauses-from-a-video-in-capcut.html)
 - [How to Edit a Talking Head Video Fast](https://talk-trim.com/en/guides/how-to-edit-a-talking-head-video-fast.html)
+- [Cómo quitar el ruido de fondo y el eco de un video](https://talk-trim.com/es/guides/como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video.html)
+- [Cómo hacer jump cuts en un video hablando a cámara](https://talk-trim.com/es/guides/como-hacer-jump-cuts-en-un-video-hablando-a-camara.html)
+- [Cómo poner subtítulos palabra por palabra a un video hablado](https://talk-trim.com/es/guides/como-poner-subtitulos-palabra-por-palabra-a-un-video-hablado.html)
+- [Cómo quitar el ruido de fondo y el eco de un video en CapCut](https://talk-trim.com/es/guides/como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-en-capcut.html)
+- [Cómo quitar las muletillas (eh, este, mmm) de un video](https://talk-trim.com/es/guides/como-quitar-las-muletillas-eh-este-mmm-de-un-video.html)
+- [Cómo cortar los silencios y las pausas largas de un video](https://talk-trim.com/es/guides/como-cortar-los-silencios-y-las-pausas-largas-de-un-video.html)
+- [Cómo editar rápido un video hablando a cámara](https://talk-trim.com/es/guides/como-editar-rapido-un-video-hablando-a-camara.html)
+- [Cách lọc tạp âm và tiếng vang trong video](https://talk-trim.com/vi/guides/cach-loc-tap-am-va-tieng-vang-trong-video.html)
 - [Cách thêm phụ đề chạy theo từng chữ cho video bằng AI](https://talk-trim.com/vi/guides/cach-them-phu-de-chay-theo-tung-chu-cho-video-bang-ai.html)
 - [Cách lọc tạp âm và tiếng vang trong video trên CapCut](https://talk-trim.com/vi/guides/cach-loc-tap-am-va-tieng-vang-trong-video-tren-capcut.html)
 - [Cách lọc tạp âm và tiếng vang trong video trên iPhone](https://talk-trim.com/vi/guides/cach-loc-tap-am-va-tieng-vang-trong-video-tren-iphone.html)

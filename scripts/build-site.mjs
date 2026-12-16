@@ -4,11 +4,11 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-import { APP_STORE_URL, BRAND, COPY, HREFLANG, LANGS, LOCALE, SITE, TOOLS, guideTitle } from './lib/content.mjs';
+import { APP_STORE_URL, BRAND, COPY, HREFLANG, LANG_NAME, LANGS, LOCALE, SITE, TOOLS, guideTitle } from './lib/content.mjs';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const topics = JSON.parse(fs.readFileSync(path.join(root, 'data/topics.json'), 'utf8'));
-const CSS_V = '20261216';
+const CSS_V = '20261216c';
 
 const esc = (s) =>
   String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -20,7 +20,7 @@ const write = (rel, text) => {
 };
 
 // ---------------------------------------------------------------------------------------------
-// Home copy
+// Home copy. `more` and `how` pair with the app screenshots in SHOTS.
 
 const HOME = {
   en: {
@@ -37,30 +37,31 @@ const HOME = {
     marquee: 'Hears 99 languages',
     featKicker: 'What it cuts',
     featTitle: 'Every part that slows your video down',
-    featLead: 'TalkTrim listens to the whole video and marks every change in the transcript, so you see exactly what goes.',
+    featLead: 'TalkTrim listens to the whole video and marks each cut, so you see exactly what goes and why.',
     feats: [
       ['Silences', 'Long pauses shortened to a natural breath, dead air at the start and end gone.'],
-      ['Ums and uhs', 'Filler sounds heard and struck, in English, Spanish and the shared “uh / um / hmm” of 99 languages.'],
+      ['Ums and uhs', 'Filler sounds heard and struck, tuned for English and Spanish, with the shared “uh / um / hmm” of 99 languages.'],
       ['Stumbles', 'False starts and words said twice: the clean take is kept.'],
+      ['Noise and echo', 'Fans, traffic and boomy rooms cleaned up in the same pass.'],
     ],
+    beforeLabel: 'Before: every cut marked',
     guidesKicker: 'Guides',
     guidesTitle: 'Editing guides for talking videos',
     guidesLead: 'Step-by-step answers to what creators search for most.',
     seeAll: 'See all',
     moreKicker: 'Did you know?',
     moreTitle: 'The edit stays yours',
-    moreLead: 'TalkTrim does the boring part, you keep the last word. Everything runs on your iPhone; your video is never uploaded.',
+    moreLead: 'Every cut is struck through in the transcript: tap a word to bring it back. Cuts blend with a short dissolve, so jump cuts don’t jump.',
     more: [
-      ['Edit by text', 'Every cut is struck through in the transcript. Tap a word to bring it back.'],
-      ['Studio sound', 'Noise and echo removed, a clearer voice and even volume.'],
       ['Auto captions', 'Word-by-word captions in your style, anywhere on the video.'],
-      ['Smooth cuts', 'A short dissolve at each cut, so jump cuts don’t jump.'],
+      ['Studio sound', 'Noise and echo removed, a clearer voice, even volume and a natural pace.'],
+      ['Your call', 'Turn each cut and sound fix on or off before you start.'],
     ],
     howKicker: 'How it works',
     howTitle: 'From raw take to ready to post',
     how: [
       ['Pick your video', 'Choose a talking video from your photos.'],
-      ['Tap Create', 'The AI listens, cuts and cleans while you watch.'],
+      ['Watch the AI work', 'It listens, cuts and cleans, and counts every second saved.'],
       ['Check and export', 'Undo any cut in the transcript, then save the video.'],
     ],
     whyKicker: 'Why creators use it',
@@ -82,10 +83,75 @@ const HOME = {
       ['Is there an Android version?', 'Not yet. TalkTrim is made for iPhone.'],
     ],
     footer: { support: 'Support', privacy: 'Privacy Policy', guides: 'Guides' },
-    allGuides: 'All guides',
     guidesIndexTitle: 'TalkTrim Guides: Editing Talking Videos',
     guidesIndexDesc: 'Guides for cutting filler words, silences and stumbles from talking videos, adding captions and cleaning up sound.',
     home: 'Home',
+    why2: 'Why it matters',
+  },
+  es: {
+    title: 'TalkTrim | Recorta videos con IA: quita muletillas, pausas y errores',
+    desc: 'TalkTrim corta los silencios, las muletillas (eh, este, mmm) y los tropiezos de tus videos hablados con un toque, en tu iPhone. Edita con texto, sonido de estudio, subtítulos automáticos.',
+    nav: { how: 'Cómo funciona', guides: 'Guías', support: 'Soporte' },
+    eyebrow: 'Recorte de video con IA · iPhone',
+    h1: ['Corta las muletillas.', 'Quédate con la historia.'],
+    lead: 'Elige un video hablado y toca una vez. TalkTrim corta los silencios, las muletillas y los tropiezos, limpia el sonido y escribe los subtítulos, en tu iPhone.',
+    chips: ['Un toque', 'Sin subir nada', '99 idiomas', 'Edita con texto'],
+    soon: 'Muy pronto en el',
+    store: 'App Store',
+    get: 'Descárgalo en el',
+    marquee: 'Entiende 99 idiomas',
+    featKicker: 'Qué corta',
+    featTitle: 'Todo lo que hace lento tu video',
+    featLead: 'TalkTrim escucha todo el video y marca cada corte, para que veas exactamente qué se va y por qué.',
+    feats: [
+      ['Silencios', 'Las pausas largas se acortan a una respiración natural; fuera el tiempo muerto del principio y del final.'],
+      ['Muletillas', '“Eh”, “este”, “mmm”: detectadas y tachadas, afinadas para el español y el inglés.'],
+      ['Tropiezos', 'Arranques en falso y palabras repetidas: se queda la toma limpia.'],
+      ['Ruido y eco', 'Ventiladores, tráfico y salas con eco, limpios en la misma pasada.'],
+    ],
+    beforeLabel: 'Antes: cada corte marcado',
+    guidesKicker: 'Guías',
+    guidesTitle: 'Guías para editar videos hablados',
+    guidesLead: 'Respuestas paso a paso a lo que más buscan los creadores.',
+    seeAll: 'Ver todo',
+    moreKicker: '¿Sabías que…?',
+    moreTitle: 'La edición sigue siendo tuya',
+    moreLead: 'Cada corte aparece tachado en la transcripción: toca una palabra para recuperarla. Los cortes se funden con una transición corta, así los jump cuts no saltan.',
+    more: [
+      ['Subtítulos automáticos', 'Subtítulos palabra por palabra con tu estilo, donde quieras en el video.'],
+      ['Sonido de estudio', 'Sin ruido ni eco, voz más clara, volumen parejo y un ritmo natural.'],
+      ['Tú decides', 'Activa o desactiva cada corte y cada arreglo de sonido antes de empezar.'],
+    ],
+    howKicker: 'Cómo funciona',
+    howTitle: 'De la toma en bruto a listo para publicar',
+    how: [
+      ['Elige tu video', 'Escoge un video hablado de tus fotos.'],
+      ['Mira trabajar a la IA', 'Escucha, corta y limpia, y cuenta cada segundo ahorrado.'],
+      ['Revisa y exporta', 'Deshaz cualquier corte en la transcripción y guarda el video.'],
+    ],
+    whyKicker: 'Por qué lo usan los creadores',
+    whyTitle: 'Por qué TalkTrim',
+    why: [
+      ['Más rápido que cortar a mano', 'Buscar cada muletilla en la línea de tiempo lleva horas. TalkTrim lo hace en una pasada.'],
+      ['Privado desde el diseño', 'El modelo de voz funciona en tu iPhone. No se sube nada.'],
+      ['Natural, no robótico', 'Las pausas se acortan, no se borran; los cortes caen en el silencio entre palabras.'],
+      ['Hecho para videos hablados', 'Vlogs, tutoriales, reseñas, clases y clips de pódcast.'],
+    ],
+    ctaTitle: 'Corta las muletillas. Quédate con la historia.',
+    ctaText: 'Un toque de la toma en bruto a un video hablado limpio y con subtítulos.',
+    faqTitle: 'Preguntas',
+    faq: [
+      ['¿Qué corta TalkTrim?', 'Silencios y pausas largas, muletillas como “eh” o “mmm”, arranques en falso y palabras repetidas. Cada cosa se puede activar o desactivar antes de empezar.'],
+      ['¿Se sube mi video?', 'No. TalkTrim ejecuta el modelo de voz en tu iPhone, así que el video nunca sale del teléfono.'],
+      ['¿Puedo deshacer un corte?', 'Sí. Cada corte aparece tachado en la transcripción; toca una palabra para recuperarla.'],
+      ['¿Qué idiomas entiende?', 'El modelo de voz entiende 99 idiomas, con las muletillas afinadas para el español y el inglés.'],
+      ['¿Hay versión para Android?', 'Todavía no. TalkTrim está hecho para iPhone.'],
+    ],
+    footer: { support: 'Soporte', privacy: 'Política de privacidad', guides: 'Guías' },
+    guidesIndexTitle: 'Guías de TalkTrim: editar videos hablados',
+    guidesIndexDesc: 'Guías para quitar muletillas, silencios y tropiezos de videos hablados, añadir subtítulos y limpiar el sonido.',
+    home: 'Inicio',
+    why2: 'Por qué importa',
   },
   vi: {
     title: 'TalkTrim | App cắt tiếng ừm à, khoảng lặng trong video bằng AI',
@@ -101,30 +167,31 @@ const HOME = {
     marquee: 'Nghe được 99 ngôn ngữ',
     featKicker: 'Cắt những gì',
     featTitle: 'Mọi thứ làm video chậm lại',
-    featLead: 'TalkTrim nghe cả video và đánh dấu mọi thay đổi trong bản chép lời, để bạn thấy rõ cắt những gì.',
+    featLead: 'TalkTrim nghe cả video và đánh dấu từng chỗ cắt, để bạn thấy rõ cắt gì và vì sao.',
     feats: [
       ['Khoảng lặng', 'Khoảng nghỉ dài rút về một nhịp thở tự nhiên, bỏ phần chết ở đầu và cuối.'],
-      ['Tiếng ừm, à', 'Nghe ra tiếng đệm và gạch đi, có tiếng Việt và 99 ngôn ngữ.'],
+      ['Tiếng ừm, à', 'Nghe ra tiếng đệm và gạch đi, trong 99 ngôn ngữ.'],
       ['Chỗ nói vấp', 'Câu nói lại và từ bị lặp: giữ lại lần nói sạch.'],
+      ['Tạp âm và tiếng vang', 'Quạt, xe cộ, phòng vang được lọc trong cùng một lượt.'],
     ],
+    beforeLabel: 'Trước: mọi chỗ cắt được đánh dấu',
     guidesKicker: 'Hướng dẫn',
     guidesTitle: 'Hướng dẫn dựng video nói chuyện',
     guidesLead: 'Trả lời từng bước những gì người làm nội dung hay tìm nhất.',
     seeAll: 'Xem tất cả',
     moreKicker: 'Bạn có biết?',
     moreTitle: 'Bản dựng vẫn là của bạn',
-    moreLead: 'TalkTrim làm phần nhàm chán, bạn quyết định cuối cùng. Mọi thứ chạy trên iPhone; video không bao giờ được tải lên.',
+    moreLead: 'Mỗi chỗ cắt được gạch trong bản chép lời: chạm một chữ để lấy lại. Chỗ cắt được làm mờ chuyển ngắn, jump cut không còn giật.',
     more: [
-      ['Sửa bằng chữ', 'Mỗi chỗ cắt được gạch trong bản chép lời. Chạm một chữ để lấy lại.'],
-      ['Âm thanh studio', 'Bỏ tạp âm và tiếng vang, giọng rõ hơn, âm lượng đều.'],
       ['Phụ đề tự động', 'Phụ đề chạy theo từng chữ, theo kiểu bạn chọn, đặt ở đâu cũng được.'],
-      ['Mượt chỗ cắt', 'Mờ chuyển ngắn ở mỗi chỗ cắt, jump cut không còn giật.'],
+      ['Âm thanh studio', 'Bỏ tạp âm và tiếng vang, giọng rõ hơn, âm lượng đều, nhịp nói tự nhiên.'],
+      ['Bạn quyết định', 'Bật hoặc tắt từng loại cắt và chỉnh âm trước khi bắt đầu.'],
     ],
     howKicker: 'Cách dùng',
     howTitle: 'Từ bản quay thô đến sẵn sàng đăng',
     how: [
       ['Chọn video', 'Chọn một video nói chuyện trong thư viện ảnh.'],
-      ['Bấm Tạo', 'AI nghe, cắt và lọc âm ngay trước mắt bạn.'],
+      ['Xem AI làm việc', 'AI nghe, cắt và lọc âm, đếm từng giây tiết kiệm được.'],
       ['Xem lại và xuất', 'Hoàn tác chỗ cắt bất kỳ trong bản chép lời, rồi lưu video.'],
     ],
     whyKicker: 'Vì sao chọn TalkTrim',
@@ -146,12 +213,21 @@ const HOME = {
       ['Có bản Android không?', 'Chưa có. TalkTrim làm cho iPhone.'],
     ],
     footer: { support: 'Hỗ trợ', privacy: 'Chính sách quyền riêng tư', guides: 'Hướng dẫn' },
-    allGuides: 'Tất cả hướng dẫn',
     guidesIndexTitle: 'Hướng dẫn TalkTrim: dựng video nói chuyện',
     guidesIndexDesc: 'Hướng dẫn cắt tiếng ừm à, khoảng lặng và chỗ nói vấp trong video nói chuyện, thêm phụ đề và lọc âm.',
     home: 'Trang chủ',
+    why2: 'Vì sao nên cắt',
   },
 };
+
+const TAGS = {
+  en: { filler: 'Filler words', silence: 'Silences', stumble: 'Stumbles', jumpcut: 'Jump cuts', captions: 'Captions', audio: 'Sound', talking: 'Talking videos' },
+  es: { filler: 'Muletillas', silence: 'Silencios', stumble: 'Tropiezos', jumpcut: 'Jump cuts', captions: 'Subtítulos', audio: 'Sonido', talking: 'Videos hablados' },
+  vi: { filler: 'Tiếng đệm', silence: 'Khoảng lặng', stumble: 'Nói vấp', jumpcut: 'Jump cut', captions: 'Phụ đề', audio: 'Âm thanh', talking: 'Video nói chuyện' },
+};
+
+/** Real screens from the app (assets/app), status bar cropped. */
+const SHOTS = { more: ['captions', 'sound', 'customize'], how: ['home', 'working', 'cuts'] };
 
 /** Languages the app hears, shown in the scrolling band. */
 const SPOKEN = [
@@ -173,6 +249,17 @@ function storeButton(t, big = false) {
   return APP_STORE_URL
     ? `<a class="store${big ? ' big' : ''}" href="${esc(APP_STORE_URL)}" rel="noopener">${inner}</a>`
     : `<span class="store soon${big ? ' big' : ''}" aria-label="${esc(`${t.soon} ${t.store}`)}">${inner}</span>`;
+}
+
+/** A phone frame around a real app screen: a still, or a muted looping clip with a still poster. */
+function phone(name, { video = false, cls = '', alt = '' } = {}) {
+  const src = `/assets/app/${name}`;
+  // the processing clips are cropped below the back button, so they are a little shorter
+  const h = ['hero', 'working'].includes(name) ? 1046 : 1110;
+  const screen = video
+    ? `<video src="${src}.mp4" poster="${src}.webp" width="540" height="${h}" autoplay muted loop playsinline preload="metadata" aria-label="${esc(alt)}"></video>`
+    : `<img src="${src}.webp" alt="${esc(alt)}" loading="lazy" width="540" height="${h}">`;
+  return `<div class="phone${cls ? ` ${cls}` : ''}"><div class="screen">${screen}</div></div>`;
 }
 
 function head({ lang, title, desc, url, type = 'website', ld = [], alternates = null, image = `${SITE}/assets/og.png` }) {
@@ -220,7 +307,6 @@ ${ld.map((o) => `<script type="application/ld+json">${json(o)}</script>`).join('
 
 function header(lang, active = '') {
   const t = HOME[lang];
-  const other = lang === 'en' ? 'vi' : 'en';
   return `<header class="top">
   <a class="brand" href="/${lang}/"><img src="/assets/icon.png" alt="" width="34" height="34"><span>${BRAND}</span></a>
   <nav>
@@ -228,7 +314,7 @@ function header(lang, active = '') {
     <a href="/${lang}/guides/"${active === 'guides' ? ' class="on"' : ''}>${esc(t.nav.guides)}</a>
     <a href="/support/">${esc(t.nav.support)}</a>
   </nav>
-  <a class="lang" href="/${other}/" hreflang="${HREFLANG[other]}">${other === 'vi' ? 'Tiếng Việt' : 'English'}</a>
+  <div class="langs">${LANGS.map((l) => `<a href="/${l}/" hreflang="${HREFLANG[l]}" title="${LANG_NAME[l]}"${l === lang ? ' class="on" aria-current="true"' : ''}>${l.toUpperCase()}</a>`).join('')}</div>
 </header>`;
 }
 
@@ -237,6 +323,7 @@ function footer(lang) {
   return `<footer class="foot">
   <div><a class="brand" href="/${lang}/"><img src="/assets/icon.png" alt="" width="28" height="28"><span>${BRAND}</span></a></div>
   <nav><a href="/${lang}/guides/">${esc(t.footer.guides)}</a><a href="/support/">${esc(t.footer.support)}</a><a href="/privacy/">${esc(t.footer.privacy)}</a></nav>
+  <nav class="foot-langs">${LANGS.map((l) => `<a href="/${l}/" hreflang="${HREFLANG[l]}">${LANG_NAME[l]}</a>`).join('')}</nav>
   <p>© ${new Date().getFullYear()} ${BRAND}</p>
 </footer>`;
 }
@@ -251,37 +338,8 @@ const ORG = {
 
 const guideUrl = (t) => `${SITE}/${t.lang}/guides/${t.slug}.html`;
 const byNewest = (a, b) => (b.date || '').localeCompare(a.date || '') || b.score - a.score;
-
-// ---------------------------------------------------------------------------------------------
-// Phone mockups (HTML, so they stay sharp and light)
-
-function phoneEdit(lang) {
-  const words =
-    lang === 'vi'
-      ? [['Chào', 0], ['mọi', 0], ['người.', 0], ['Ừm,', 1], ['hôm', 0], ['nay', 0], ['mình', 0], ['…0,9s…', 2], ['sẽ', 0], ['sẽ', 1], ['chỉ', 0], ['các', 0], ['bạn', 0], ['cách', 0], ['à,', 1], ['quay', 0], ['video.', 0]]
-      : [['Hey', 0], ['everyone.', 0], ['Um,', 1], ['welcome', 0], ['to', 0], ['…0.9s…', 2], ['my', 0], ['my', 1], ['garage.', 0], ['Uh,', 1], ['today', 0], ['I’ll', 0], ['show', 0], ['you', 0], ['how', 0], ['I', 0], ['edit.', 0]];
-  const text = words
-    .map(([w, k]) => (k === 1 ? `<s>${esc(w)}</s>` : k === 2 ? `<i>${esc(w)}</i>` : esc(w)))
-    .join(' ');
-  return `<div class="phone">
-  <div class="screen">
-    <div class="bar"><span>9:41</span><span class="dots"></span></div>
-    <div class="result"><b>−6.3s</b><span>${lang === 'vi' ? '6 ừm · 4 khoảng lặng' : '6 ums · 4 silences'}</span></div>
-    <p class="script">${text}</p>
-  </div>
-</div>`;
-}
-
-function phoneVideo(lang) {
-  return `<div class="phone back">
-  <div class="screen video">
-    <div class="bar"><span>9:41</span><span class="dots"></span></div>
-    <div class="frame"><div class="face"></div><div class="cap">${lang === 'vi' ? 'hôm nay mình sẽ <em>chỉ</em> bạn' : 'today I’ll <em>show</em> you'}</div></div>
-    <div class="wave">${Array.from({ length: 28 }, (_, i) => `<span style="height:${[30, 60, 80, 45, 20, 8, 6, 50, 90, 70, 40, 65, 30, 6, 5, 55, 85, 60, 35, 75, 50, 25, 7, 6, 45, 80, 55, 30][i]}%"${[5, 6, 13, 14, 22, 23].includes(i) ? ' class="cut"' : ''}></span>`).join('')}</div>
-    <div class="btn">${lang === 'vi' ? 'Tạo' : 'Create'}</div>
-  </div>
-</div>`;
-}
+const homeAlternates = () =>
+  Object.fromEntries([...LANGS.map((l) => [HREFLANG[l], `${SITE}/${l}/`]), ['x-default', `${SITE}/en/`]]);
 
 // ---------------------------------------------------------------------------------------------
 // Pages
@@ -292,14 +350,7 @@ function homePage(lang) {
   const guides = topics.filter((g) => g.lang === lang).sort(byNewest).slice(0, 6);
   const marquee = [...SPOKEN, ...SPOKEN].map((n) => `<span>${esc(n)}</span>`).join('');
   const ld = [
-    {
-      '@context': 'https://schema.org',
-      '@type': 'WebSite',
-      name: BRAND,
-      url: SITE,
-      inLanguage: LANGS.map((l) => HREFLANG[l]),
-      publisher: ORG,
-    },
+    { '@context': 'https://schema.org', '@type': 'WebSite', name: BRAND, url: SITE, inLanguage: LANGS.map((l) => HREFLANG[l]), publisher: ORG },
     {
       '@context': 'https://schema.org',
       '@type': 'SoftwareApplication',
@@ -309,6 +360,7 @@ function homePage(lang) {
       description: t.desc,
       url,
       image: `${SITE}/assets/icon.png`,
+      screenshot: [...SHOTS.how, ...SHOTS.more].map((s) => `${SITE}/assets/app/${s}.webp`),
       ...(APP_STORE_URL ? { downloadUrl: APP_STORE_URL } : {}),
       publisher: ORG,
     },
@@ -318,9 +370,8 @@ function homePage(lang) {
       mainEntity: t.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
     },
   ];
-  const alternates = Object.fromEntries([...LANGS.map((l) => [HREFLANG[l], `${SITE}/${l}/`]), ['x-default', `${SITE}/en/`]]);
 
-  return `${head({ lang, title: t.title, desc: t.desc, url, ld, alternates })}
+  return `${head({ lang, title: t.title, desc: t.desc, url, ld, alternates: homeAlternates() })}
 <body>
 ${header(lang)}
 <main>
@@ -332,7 +383,10 @@ ${header(lang)}
     <div class="cta-row">${storeButton(t)}</div>
     <ul class="chips">${t.chips.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>
   </div>
-  <div class="hero-art" aria-hidden="true">${phoneVideo(lang)}${phoneEdit(lang)}</div>
+  <div class="hero-art">
+    ${phone('cuts', { cls: 'side', alt: t.more[0][0] })}
+    ${phone('hero', { video: true, cls: 'main', alt: t.how[1][0] })}
+  </div>
 </section>
 
 <section class="band" aria-label="${esc(t.marquee)}">
@@ -340,26 +394,19 @@ ${header(lang)}
   <div class="marquee"><div class="track">${marquee}</div></div>
 </section>
 
-<section class="block">
-  <div class="kicker">${esc(t.featKicker)}</div>
-  <h2>${esc(t.featTitle)}</h2>
-  <p class="sub">${esc(t.featLead)}</p>
-  <div class="cards three">
-    ${t.feats
-      .map(
-        ([h, p], i) => `<article class="card feat">
-      <div class="demo d${i}" aria-hidden="true">${
-        i === 0
-          ? `<span>${lang === 'vi' ? 'xong rồi' : 'done.'}</span><i>${lang === 'vi' ? '…1,8s…' : '…1.8s…'}</i><span>${lang === 'vi' ? 'Tiếp' : 'Next'}</span>`
-          : i === 1
-            ? `<span>${lang === 'vi' ? 'Chào,' : 'Hey,'}</span><s>${lang === 'vi' ? 'ừm,' : 'um,'}</s><span>${lang === 'vi' ? 'hôm nay' : 'today'}</span>`
-            : `<s>${lang === 'vi' ? 'mình sẽ' : 'I will'}</s><span>${lang === 'vi' ? 'mình sẽ chỉ' : 'I will show'}</span>`
-      }</div>
-      <h3>${esc(h)}</h3><p>${esc(p)}</p>
-    </article>`,
-      )
-      .join('\n    ')}
+<section class="block split media-right">
+  <div>
+    <div class="kicker">${esc(t.featKicker)}</div>
+    <h2>${esc(t.featTitle)}</h2>
+    <p class="sub">${esc(t.featLead)}</p>
+    <ul class="ticks">
+      ${t.feats.map(([h, p]) => `<li><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('\n      ')}
+    </ul>
   </div>
+  <figure class="clip">
+    <video src="/assets/app/before.mp4" poster="/assets/app/before.webp" width="540" height="934" autoplay muted loop playsinline preload="metadata" aria-label="${esc(t.beforeLabel)}"></video>
+    <figcaption>${esc(t.beforeLabel)}</figcaption>
+  </figure>
 </section>
 ${
   guides.length
@@ -372,22 +419,20 @@ ${
 </section>`
     : ''
 }
-<section class="block split">
-  <div>
-    <div class="kicker">${esc(t.moreKicker)}</div>
-    <h2>${esc(t.moreTitle)}</h2>
-    <p class="sub">${esc(t.moreLead)}</p>
-  </div>
-  <div class="cards two">
-    ${t.more.map(([h, p]) => `<article class="card"><h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join('\n    ')}
+<section class="block">
+  <div class="kicker">${esc(t.moreKicker)}</div>
+  <h2>${esc(t.moreTitle)}</h2>
+  <p class="sub">${esc(t.moreLead)}</p>
+  <div class="shots">
+    ${t.more.map(([h, p], i) => `<article>${phone(SHOTS.more[i], { alt: h })}<h3>${esc(h)}</h3><p>${esc(p)}</p></article>`).join('\n    ')}
   </div>
 </section>
 
 <section class="block" id="how">
   <div class="kicker">${esc(t.howKicker)}</div>
   <h2>${esc(t.howTitle)}</h2>
-  <ol class="steps">
-    ${t.how.map(([h, p], i) => `<li><span class="num">${i + 1}</span><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('\n    ')}
+  <ol class="shots steps-shots">
+    ${t.how.map(([h, p], i) => `<li>${phone(SHOTS.how[i], { alt: h })}<span class="num">${i + 1}</span><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('\n    ')}
   </ol>
 </section>
 
@@ -418,15 +463,15 @@ ${footer(lang)}
 }
 
 function guideCard(g) {
-  return `<a class="card guide" href="/${g.lang}/guides/${g.slug}.html"><span class="tag">${esc(tagOf(g))}</span><h3>${esc(g.title)}</h3><span class="read">${esc(COPY[g.lang].readGuide)} →</span></a>`;
+  return `<a class="card guide" href="/${g.lang}/guides/${g.slug}.html"><span class="tag">${esc(TAGS[g.lang][g.intent])}</span><h3>${esc(g.title)}</h3><span class="read">${esc(COPY[g.lang].readGuide)} →</span></a>`;
 }
 
-function tagOf(g) {
-  const tags = {
-    en: { filler: 'Filler words', silence: 'Silences', stumble: 'Stumbles', jumpcut: 'Jump cuts', captions: 'Captions', audio: 'Sound', talking: 'Talking videos' },
-    vi: { filler: 'Tiếng đệm', silence: 'Khoảng lặng', stumble: 'Nói vấp', jumpcut: 'Jump cut', captions: 'Phụ đề', audio: 'Âm thanh', talking: 'Video nói chuyện' },
+function breadcrumbs(items) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })),
   };
-  return tags[g.lang][g.intent];
 }
 
 function guidesIndex(lang) {
@@ -444,7 +489,8 @@ function guidesIndex(lang) {
     },
     breadcrumbs([[t.home, `${SITE}/${lang}/`], [t.nav.guides, url]]),
   ];
-  return `${head({ lang, title: `${t.guidesIndexTitle} | ${BRAND}`, desc: t.guidesIndexDesc, url, ld })}
+  const alternates = Object.fromEntries([...LANGS.map((l) => [HREFLANG[l], `${SITE}/${l}/guides/`]), ['x-default', `${SITE}/en/guides/`]]);
+  return `${head({ lang, title: `${t.guidesIndexTitle} | ${BRAND}`, desc: t.guidesIndexDesc, url, ld, alternates })}
 <body>
 ${header(lang, 'guides')}
 <main class="narrow">
@@ -452,21 +498,13 @@ ${header(lang, 'guides')}
   <h1 class="page-title">${esc(t.guidesIndexTitle)}</h1>
   <p class="sub">${esc(t.guidesIndexDesc)}</p>
   <div class="cards guides">
-    ${list.map((g) => guideCard(g)).join('\n    ') || ''}
+    ${list.map((g) => guideCard(g)).join('\n    ')}
   </div>
 </main>
 ${footer(lang)}
 </body>
 </html>
 `;
-}
-
-function breadcrumbs(items) {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'BreadcrumbList',
-    itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })),
-  };
 }
 
 function guidePage(g) {
@@ -476,7 +514,6 @@ function guidePage(g) {
   const tool = g.tool ? TOOLS[g.tool] : null;
   const toolPhrase = tool ? tool[g.lang] : '';
   const desc = c.desc(g.title);
-  const handSteps = c.handSteps[g.intent];
   const faq = c.faq(g, tool?.name);
   const related = topics
     .filter((o) => o.lang === g.lang && o.slug !== g.slug)
@@ -515,21 +552,22 @@ function guidePage(g) {
 ${header(g.lang, 'guides')}
 <main class="narrow article">
   <nav class="crumbs"><a href="/${g.lang}/">${esc(t.home)}</a> › <a href="/${g.lang}/guides/">${esc(t.nav.guides)}</a></nav>
-  <span class="tag">${esc(tagOf(g))}</span>
+  <span class="tag">${esc(TAGS[g.lang][g.intent])}</span>
   <h1 class="page-title">${esc(g.title)}</h1>
   <p class="meta">${esc(c.updated)} <time datetime="${g.date}">${g.date}</time></p>
   <div class="answer">${esc(c.quick(g, toolPhrase))}</div>
 
-  <h2>${esc(g.lang === 'vi' ? 'Vì sao nên cắt' : 'Why it matters')}</h2>
+  <h2>${esc(t.why2)}</h2>
   <p>${esc(c.why[g.intent])}</p>
   <ul>${c.bullets[g.intent].map((b) => `<li>${esc(b)}</li>`).join('')}</ul>
 
   <h2>${esc(c.byHand(toolPhrase))}</h2>
-  <ol>${handSteps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
+  <ol>${c.handSteps[g.intent].map((s) => `<li>${esc(s)}</li>`).join('')}</ol>
   <p class="note">${esc(c.handNote(tool && !['AI', 'free', 'online'].includes(tool.name) ? tool.name : ''))}</p>
 
   <h2>${esc(c.oneTap)}</h2>
   <p>${esc(c.oneTapIntro[g.intent])}</p>
+  <div class="article-shots">${phone('working', { alt: c.steps[1][0] })}${phone('cuts', { alt: c.steps[2][0] })}</div>
   <ol class="steps small">${c.steps.map(([h, p], i) => `<li><span class="num">${i + 1}</span><h3>${esc(h)}</h3><p>${esc(p)}</p></li>`).join('')}</ol>
 
   <h2>${esc(c.tipsTitle)}</h2>
@@ -563,17 +601,17 @@ ${footer(g.lang)}
 `;
 }
 
+/** The root: English unless the browser asks for one of the other languages. */
 function chooser() {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${BRAND} | AI Video Trimmer for Talking Videos</title>
+<title>${esc(HOME.en.title)}</title>
 <meta name="description" content="${esc(HOME.en.desc)}">
-<link rel="canonical" href="${SITE}/">
-${LANGS.map((l) => `<link rel="alternate" hreflang="${HREFLANG[l]}" href="${SITE}/${l}/">`).join('\n')}
-<link rel="alternate" hreflang="x-default" href="${SITE}/en/">
+<link rel="canonical" href="${SITE}/en/">
+${Object.entries(homeAlternates()).map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${u}">`).join('\n')}
 <link rel="icon" href="/assets/icon.png" type="image/png">
 <meta property="og:title" content="${esc(HOME.en.title)}">
 <meta property="og:description" content="${esc(HOME.en.desc)}">
@@ -583,10 +621,11 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${HREFLANG[l]}" href="${SITE
   (function () {
     if (new URLSearchParams(location.search).has('no_redirect')) return;
     var langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
-    var tz = '';
-    try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
-    var vi = tz === 'Asia/Ho_Chi_Minh' || tz === 'Asia/Saigon' || langs.some(function (l) { return /^vi\\b/i.test(l); });
-    location.replace(vi ? '/vi/' : '/en/');
+    var first = (langs[0] || '').toLowerCase();
+    var target = '/en/';
+    if (/^es\\b/.test(first)) target = '/es/';
+    else if (/^vi\\b/.test(first)) target = '/vi/';
+    location.replace(target);
   })();
 </script>
 </head>
@@ -594,9 +633,8 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${HREFLANG[l]}" href="${SITE
 <main class="narrow chooser">
   <a class="brand" href="/en/"><img src="/assets/icon.png" alt="" width="48" height="48"><span>${BRAND}</span></a>
   <h1 class="page-title">Choose your language</h1>
-  <div class="cards two">
-    <a class="card guide" href="/en/"><h3>English</h3><span class="read">talk-trim.com/en →</span></a>
-    <a class="card guide" href="/vi/"><h3>Tiếng Việt</h3><span class="read">talk-trim.com/vi →</span></a>
+  <div class="cards guides">
+    ${LANGS.map((l) => `<a class="card guide" href="/${l}/" hreflang="${HREFLANG[l]}"><h3>${LANG_NAME[l]}</h3><span class="read">talk-trim.com/${l} →</span></a>`).join('\n    ')}
   </div>
 </main>
 </body>
@@ -606,9 +644,10 @@ ${LANGS.map((l) => `<link rel="alternate" hreflang="${HREFLANG[l]}" href="${SITE
 
 function sitemap() {
   const today = new Date().toISOString().slice(0, 10);
+  const alt = (fn) => [...LANGS.map((x) => [HREFLANG[x], fn(x)]), ['x-default', fn('en')]];
   const urls = [
-    ...LANGS.map((l) => ({ loc: `${SITE}/${l}/`, lastmod: today, alt: LANGS.map((x) => [HREFLANG[x], `${SITE}/${x}/`]) })),
-    ...LANGS.map((l) => ({ loc: `${SITE}/${l}/guides/`, lastmod: today })),
+    ...LANGS.map((l) => ({ loc: `${SITE}/${l}/`, lastmod: today, alt: alt((x) => `${SITE}/${x}/`) })),
+    ...LANGS.map((l) => ({ loc: `${SITE}/${l}/guides/`, lastmod: today, alt: alt((x) => `${SITE}/${x}/guides/`) })),
     ...topics.map((g) => ({ loc: guideUrl(g), lastmod: g.date })),
     { loc: `${SITE}/support/`, lastmod: today },
     { loc: `${SITE}/privacy/`, lastmod: today },
@@ -628,28 +667,27 @@ ${urls
 }
 
 function llms() {
-  const lines = [
+  const order = (a, b) => LANGS.indexOf(a.lang) - LANGS.indexOf(b.lang) || byNewest(a, b);
+  return [
     `# ${BRAND}`,
     '',
     `> ${HOME.en.desc}`,
     '',
     '## App',
     '- Platform: iPhone (iOS). No Android version.',
-    '- What it does: cuts silences, filler words (um, uh) and stumbles (false starts, repeated words) from talking videos in one tap; edit by text (tap a word to restore it); studio sound (noise and echo removal, clearer voice, even volume); word-by-word auto captions; smooth cuts (short dissolve).',
+    '- What it does: cuts silences, filler words (um, uh) and stumbles (false starts, repeated words) from talking videos in one tap; edit by text (tap a word to restore it); studio sound (noise and echo removal, clearer voice, even volume, natural pace); word-by-word auto captions; smooth cuts (short dissolve).',
     '- Privacy: the speech model runs on the iPhone; videos are never uploaded.',
     '- Languages: hears 99 languages; filler words tuned for English and Spanish.',
     '',
     '## Pages',
-    `- [Home (English)](${SITE}/en/)`,
-    `- [Trang chủ (Tiếng Việt)](${SITE}/vi/)`,
+    ...LANGS.map((l) => `- [${HOME[l].home} (${LANG_NAME[l]})](${SITE}/${l}/)`),
     `- [Support](${SITE}/support/)`,
     `- [Privacy Policy](${SITE}/privacy/)`,
     '',
     '## Guides',
-    ...topics.sort(byNewest).map((g) => `- [${g.title}](${guideUrl(g)})`),
+    ...[...topics].sort(order).map((g) => `- [${g.title}](${guideUrl(g)})`),
     '',
-  ];
-  return lines.join('\n');
+  ].join('\n');
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -673,17 +711,14 @@ for (const lang of LANGS) {
 }
 write('index.html', chooser());
 write('sitemap.xml', sitemap());
-write(
-  'robots.txt',
-  `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`,
-);
+write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 write('llms.txt', llms());
 write(
   'site.webmanifest',
   JSON.stringify(
-    { name: BRAND, short_name: BRAND, start_url: '/', display: 'standalone', background_color: '#1C1C24', theme_color: '#1C1C24', icons: [{ src: '/assets/icon.png', sizes: '1024x1024', type: 'image/png' }] },
+    { name: BRAND, short_name: BRAND, start_url: '/en/', display: 'standalone', background_color: '#1C1C24', theme_color: '#1C1C24', icons: [{ src: '/assets/icon.png', sizes: '1024x1024', type: 'image/png' }] },
     null,
     2,
   ),
 );
-console.log(`Built ${LANGS.length} home pages, ${topics.length} guides, sitemap with ${topics.length + LANGS.length * 2 + 2} URLs.`);
+console.log(`Built ${LANGS.length} home pages, ${topics.length} guides.`);

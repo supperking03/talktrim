@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://talk-trim.com/en/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://talk-trim.com/en/"/><xhtml:link rel="alternate" hreflang="vi-VN" href="https://talk-trim.com/vi/"/></url>
-  <url><loc>https://talk-trim.com/vi/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://talk-trim.com/en/"/><xhtml:link rel="alternate" hreflang="vi-VN" href="https://talk-trim.com/vi/"/></url>
-  <url><loc>https://talk-trim.com/en/guides/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://talk-trim.com/vi/guides/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://talk-trim.com/en/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://talk-trim.com/en/"/><xhtml:link rel="alternate" hreflang="es" href="https://talk-trim.com/es/"/><xhtml:link rel="alternate" hreflang="vi-VN" href="https://talk-trim.com/vi/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://talk-trim.com/en/"/></url>
+  <url><loc>https://talk-trim.com/es/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://talk-trim.com/en/"/><xhtml:link rel="alternate" hreflang="es" href="https://talk-trim.com/es/"/><xhtml:link rel="alternate" hreflang="vi-VN" href="https://talk-trim.com/vi/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://talk-trim.com/en/"/></url>
+  <url><loc>https://talk-trim.com/vi/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://talk-trim.com/en/"/><xhtml:link rel="alternate" hreflang="es" href="https://talk-trim.com/es/"/><xhtml:link rel="alternate" hreflang="vi-VN" href="https://talk-trim.com/vi/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://talk-trim.com/en/"/></url>
+  <url><loc>https://talk-trim.com/en/guides/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://talk-trim.com/en/guides/"/><xhtml:link rel="alternate" hreflang="es" href="https://talk-trim.com/es/guides/"/><xhtml:link rel="alternate" hreflang="vi-VN" href="https://talk-trim.com/vi/guides/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://talk-trim.com/en/guides/"/></url>
+  <url><loc>https://talk-trim.com/es/guides/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://talk-trim.com/en/guides/"/><xhtml:link rel="alternate" hreflang="es" href="https://talk-trim.com/es/guides/"/><xhtml:link rel="alternate" hreflang="vi-VN" href="https://talk-trim.com/vi/guides/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://talk-trim.com/en/guides/"/></url>
+  <url><loc>https://talk-trim.com/vi/guides/</loc><lastmod>2026-12-16</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://talk-trim.com/en/guides/"/><xhtml:link rel="alternate" hreflang="es" href="https://talk-trim.com/es/guides/"/><xhtml:link rel="alternate" hreflang="vi-VN" href="https://talk-trim.com/vi/guides/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://talk-trim.com/en/guides/"/></url>
   <url><loc>https://talk-trim.com/en/guides/how-to-remove-filler-words-um-uh-from-a-video.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://talk-trim.com/vi/guides/cach-loc-tap-am-va-tieng-vang-trong-video.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://talk-trim.com/en/guides/how-to-cut-silences-and-long-pauses-from-a-video.html</loc><lastmod>2026-12-16</lastmod></url>
@@ -19,6 +21,13 @@
   <url><loc>https://talk-trim.com/vi/guides/cach-xoa-tieng-um-a-tu-dem-khoi-video.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://talk-trim.com/vi/guides/cach-cat-khoang-lang-va-doan-ngap-ngung-trong-video.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://talk-trim.com/vi/guides/cach-edit-video-noi-chuyen-talking-head-that-nhanh.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://talk-trim.com/es/guides/como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://talk-trim.com/es/guides/como-hacer-jump-cuts-en-un-video-hablando-a-camara.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://talk-trim.com/es/guides/como-poner-subtitulos-palabra-por-palabra-a-un-video-hablado.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://talk-trim.com/es/guides/como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-en-capcut.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://talk-trim.com/es/guides/como-quitar-las-muletillas-eh-este-mmm-de-un-video.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://talk-trim.com/es/guides/como-cortar-los-silencios-y-las-pausas-largas-de-un-video.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://talk-trim.com/es/guides/como-editar-rapido-un-video-hablando-a-camara.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://talk-trim.com/support/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://talk-trim.com/privacy/</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>

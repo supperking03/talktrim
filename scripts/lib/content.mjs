@@ -7,49 +7,51 @@ export const SITE = 'https://talk-trim.com';
 export const BRAND = 'TalkTrim';
 /** Set once the app is live; until then the store button says "coming soon". */
 export const APP_STORE_URL = '';
-export const LANGS = ['en', 'vi'];
-export const LOCALE = { en: 'en_US', vi: 'vi_VN' };
-export const HREFLANG = { en: 'en', vi: 'vi-VN' };
+/** English leads (the x-default and the root), then the other markets. */
+export const LANGS = ['en', 'es', 'vi'];
+export const LOCALE = { en: 'en_US', es: 'es_ES', vi: 'vi_VN' };
+export const HREFLANG = { en: 'en', es: 'es', vi: 'vi-VN' };
+export const LANG_NAME = { en: 'English', es: 'Español', vi: 'Tiếng Việt' };
 
 /** What a search is about. `match` runs on the lowercased, accent-stripped suggestion. */
 export const INTENTS = {
   filler: {
-    match: /\b(filler|um+s?|uh+s?|ums and uhs|erm|ah+s?|like words|tu dem|tieng a|tieng u|tu thua|a u|u a)\b/,
+    match: /\b(filler|um+s?|uh+s?|ums and uhs|erm|ah+s?|like words|muletillas?|palabras de relleno|eh+|mmm+|tu dem|tieng a|tieng u|tu thua|a u|u a)\b/,
   },
   silence: {
-    match: /\b(silence|silent|pause|pauses|dead air|quiet parts|gaps?|khoang lang|im lang|doan lang|cat lang|khoang trong)\b/,
+    match: /\b(silence|silent|pause|pauses|dead air|quiet parts|gaps?|silencios?|pausas?|espacios en blanco|khoang lang|im lang|doan lang|cat lang|khoang trong)\b/,
   },
   stumble: {
-    match: /\b(mistakes?|stutter|stumble|repeated words?|bad takes?|retakes?|false starts?|noi vap|noi lap|vap|lap tu|noi sai|cat loi)\b/,
+    match: /\b(mistakes?|stutter|stumble|repeated words?|bad takes?|retakes?|false starts?|errores|equivocaciones|tartamudeo|palabras repetidas|noi vap|noi lap|vap|lap tu|noi sai|cat loi)\b/,
   },
-  jumpcut: { match: /\b(jump ?cuts?|auto ?cut|autocut|cat nhanh|jumpcut)\b/ },
-  captions: { match: /\b(captions?|subtitles?|subs|phu de|chu chay|sub)\b/ },
+  jumpcut: { match: /\b(jump ?cuts?|auto ?cut|autocut|cortes? rapidos?|cat nhanh|jumpcut)\b/ },
+  captions: { match: /\b(captions?|subtitles?|subs|subtitulos?|phu de|chu chay|sub)\b/ },
   audio: {
-    match: /\b(background noise|noise|echo|reverb|voice clarity|clean audio|enhance (?:voice|audio)|tap am|on nen|tieng vang|loc am|khu on|lam ro giong)\b/,
+    match: /\b(background noise|noise|echo|reverb|voice clarity|clean audio|enhance (?:voice|audio)|ruido de fondo|ruido|eco|mejorar (?:el )?audio|tap am|on nen|tieng vang|loc am|khu on|lam ro giong)\b/,
   },
   talking: {
-    match: /\b(talking head|talking video|talking-head|vlog|video noi|quay noi|video talking)\b/,
+    match: /\b(talking head|talking video|talking-head|vlog|video hablando|cabeza parlante|video noi|quay noi|video talking)\b/,
   },
 };
 
 /** Where or how: an editor, a platform, or a constraint ("free", "online"). */
 export const TOOLS = {
-  capcut: { match: /\bcap ?cut\b/, en: 'in CapCut', vi: 'trên CapCut', name: 'CapCut' },
-  premiere: { match: /\bpremiere\b/, en: 'in Premiere Pro', vi: 'trong Premiere Pro', name: 'Premiere Pro' },
-  finalcut: { match: /\bfinal cut\b/, en: 'in Final Cut Pro', vi: 'trong Final Cut Pro', name: 'Final Cut Pro' },
-  davinci: { match: /\b(davinci|resolve)\b/, en: 'in DaVinci Resolve', vi: 'trong DaVinci Resolve', name: 'DaVinci Resolve' },
-  imovie: { match: /\bimovie\b/, en: 'in iMovie', vi: 'trên iMovie', name: 'iMovie' },
-  descript: { match: /\bdescript\b/, en: 'in Descript', vi: 'trong Descript', name: 'Descript' },
-  tiktok: { match: /\btik ?tok\b/, en: 'for TikTok', vi: 'đăng TikTok', name: 'TikTok' },
-  reels: { match: /\b(reels?|instagram)\b/, en: 'for Instagram Reels', vi: 'đăng Instagram Reels', name: 'Instagram' },
-  shorts: { match: /\bshorts\b/, en: 'for YouTube Shorts', vi: 'đăng YouTube Shorts', name: 'YouTube Shorts' },
-  youtube: { match: /\byoutube\b/, en: 'for YouTube', vi: 'đăng YouTube', name: 'YouTube' },
-  podcast: { match: /\bpodcasts?\b/, en: 'for podcasts', vi: 'khi làm podcast', name: 'podcast' },
-  zoom: { match: /\bzoom\b/, en: 'from Zoom recordings', vi: 'từ bản ghi Zoom', name: 'Zoom' },
-  iphone: { match: /\b(iphone|ios|ipad)\b/, en: 'on iPhone', vi: 'trên iPhone', name: 'iPhone' },
-  ai: { match: /\b(ai|a\.i\.|automatic(?:ally)?|auto|tu dong)\b/, en: 'with AI', vi: 'bằng AI', name: 'AI' },
-  free: { match: /\b(free|mien phi)\b/, en: 'for free', vi: 'miễn phí', name: 'free' },
-  online: { match: /\bonline\b/, en: 'without uploading', vi: 'không cần tải lên mạng', name: 'online' },
+  capcut: { match: /\bcap ?cut\b/, en: 'in CapCut', es: 'en CapCut', vi: 'trên CapCut', name: 'CapCut' },
+  premiere: { match: /\bpremiere\b/, en: 'in Premiere Pro', es: 'en Premiere Pro', vi: 'trong Premiere Pro', name: 'Premiere Pro' },
+  finalcut: { match: /\bfinal cut\b/, en: 'in Final Cut Pro', es: 'en Final Cut Pro', vi: 'trong Final Cut Pro', name: 'Final Cut Pro' },
+  davinci: { match: /\b(davinci|resolve)\b/, en: 'in DaVinci Resolve', es: 'en DaVinci Resolve', vi: 'trong DaVinci Resolve', name: 'DaVinci Resolve' },
+  imovie: { match: /\bimovie\b/, en: 'in iMovie', es: 'en iMovie', vi: 'trên iMovie', name: 'iMovie' },
+  descript: { match: /\bdescript\b/, en: 'in Descript', es: 'en Descript', vi: 'trong Descript', name: 'Descript' },
+  tiktok: { match: /\btik ?tok\b/, en: 'for TikTok', es: 'para TikTok', vi: 'đăng TikTok', name: 'TikTok' },
+  reels: { match: /\b(reels?|instagram)\b/, en: 'for Instagram Reels', es: 'para Instagram Reels', vi: 'đăng Instagram Reels', name: 'Instagram' },
+  shorts: { match: /\bshorts\b/, en: 'for YouTube Shorts', es: 'para YouTube Shorts', vi: 'đăng YouTube Shorts', name: 'YouTube Shorts' },
+  youtube: { match: /\byoutube\b/, en: 'for YouTube', es: 'para YouTube', vi: 'đăng YouTube', name: 'YouTube' },
+  podcast: { match: /\bpodcasts?\b/, en: 'for podcasts', es: 'para pódcast', vi: 'khi làm podcast', name: 'podcast' },
+  zoom: { match: /\bzoom\b/, en: 'from Zoom recordings', es: 'de grabaciones de Zoom', vi: 'từ bản ghi Zoom', name: 'Zoom' },
+  iphone: { match: /\b(iphone|ios|ipad)\b/, en: 'on iPhone', es: 'en iPhone', vi: 'trên iPhone', name: 'iPhone' },
+  ai: { match: /\b(ai|a\.i\.|automatic(?:ally)?|auto|ia|automaticamente|automatico|tu dong)\b/, en: 'with AI', es: 'con IA', vi: 'bằng AI', name: 'AI' },
+  free: { match: /\b(free|gratis|mien phi)\b/, en: 'for free', es: 'gratis', vi: 'miễn phí', name: 'free' },
+  online: { match: /\bonline\b/, en: 'without uploading', es: 'sin subir el video', vi: 'không cần tải lên mạng', name: 'online' },
 };
 
 /** Searches the app can't honestly answer: skipped by the bot. */
@@ -363,6 +365,146 @@ const T = {
     desc: (title) => `${title}: cách nhanh và cách thủ công, kèm mẹo để video tự nhiên. TalkTrim cắt tiếng ừm à, khoảng lặng và chỗ vấp trong 1 chạm trên iPhone.`,
     quick: (topic, toolPhrase) =>
       `Để xử lý ${T.vi.what[topic.intent]}${toolPhrase ? ` ${toolPhrase}` : ''}, bạn có thể cắt tay từng chỗ trên timeline, hoặc để app tự tìm. TalkTrim làm trong 1 chạm trên iPhone và hiện mọi chỗ cắt trong bản chép lời, để bạn hoàn tác chỗ nào cũng được.`,
+  },
+  es: {
+    title: {
+      filler: 'Cómo quitar las muletillas (eh, este, mmm) de un video',
+      silence: 'Cómo cortar los silencios y las pausas largas de un video',
+      stumble: 'Cómo quitar errores y palabras repetidas de un video',
+      jumpcut: 'Cómo hacer jump cuts en un video hablando a cámara',
+      captions: 'Cómo poner subtítulos palabra por palabra a un video hablado',
+      audio: 'Cómo quitar el ruido de fondo y el eco de un video',
+      talking: 'Cómo editar rápido un video hablando a cámara',
+    },
+    what: {
+      filler: 'las muletillas como “eh”, “este” o “mmm” que decimos mientras pensamos',
+      silence: 'los silencios y las pausas largas entre frases',
+      stumble: 'los arranques en falso, los tartamudeos y las palabras dichas dos veces',
+      jumpcut: 'los momentos muertos entre frases, para que la charla fluya',
+      captions: 'subtítulos que siguen cada palabra que dices',
+      audio: 'el ruido de fondo, el eco de la sala y el volumen desigual',
+      talking: 'las muletillas, las pausas y los tropiezos de un video hablado',
+    },
+    why: {
+      filler:
+        'Las muletillas son normales al hablar, pero en video se acumulan. Un clip de un minuto puede tener diez o más, y cada una hace que suenes menos seguro y que el video se sienta más lento. En TikTok o Reels, la gente decide en segundos si sigue mirando.',
+      silence:
+        'Las pausas que suenan naturales en una conversación se sienten largas en pantalla. Cada segundo de silencio es un momento para deslizar al siguiente video, y los huecos largos hacen lento hasta un buen mensaje.',
+      stumble:
+        'Casi nadie graba una toma perfecta. Una frase empezada de nuevo o una palabra repetida pasa desapercibida al grabar, pero se nota al ver el video. Quitarlas te hace sonar preparado sin volver a grabar.',
+      jumpcut:
+        'El jump cut es la edición clásica de los videos hablados: se quitan los huecos y los titubeos entre frases para que el video avance al ritmo de las ideas, no al de la grabación.',
+      captions:
+        'La mayoría de los videos cortos se ven al principio sin sonido. Los subtítulos que se iluminan palabra por palabra mantienen a la gente leyendo y hacen tu video accesible para quien no puede oírlo.',
+      audio:
+        'La gente perdona una imagen normalita mucho antes que un mal sonido. El zumbido, el tráfico, el ventilador y el eco de una sala vacía cansan al oyente aunque el contenido sea bueno.',
+      talking:
+        'Un video hablado depende sobre todo del ritmo: las muletillas, las pausas largas y las frases repetidas son lo que hace que una grabación se vea en bruto. Quitarlas es casi toda la edición.',
+    },
+    bullets: {
+      filler: ['Hacen que suenes menos seguro.', 'Hacen el video más lento.', 'Es lo primero que se nota al volver a verlo.'],
+      silence: ['Los silencios dan tiempo para deslizar.', 'Un ritmo ágil retiene la atención en videos cortos.', 'Una pausa natural ayuda: deja una respiración corta y quita el tiempo muerto.'],
+      stumble: ['No hace falta grabar toda la toma otra vez.', 'Conservas la energía de la primera toma.', 'El mensaje llega claro, como si estuviera planeado.'],
+      jumpcut: ['Más ritmo, más tiempo de visualización.', 'Te ves ágil y preparado.', 'Sirve para vlogs, tutoriales, reseñas y clips de pódcast.'],
+      captions: ['Se puede seguir el video sin sonido.', 'Las palabras clave destacan en pantalla.', 'Más gente entiende el video.'],
+      audio: ['Una voz clara hace que sigan escuchando.', 'Con el volumen parejo nadie toca el botón de volumen.', 'Una voz limpia suena más profesional.'],
+      talking: ['Ritmo más ágil, más tiempo de visualización.', 'Suenas más seguro.', 'Editar deja de ser lo más lento de publicar.'],
+    },
+    byHand: (tool) => `Hacerlo a mano${tool ? ` ${tool}` : ''}`,
+    handSteps: {
+      filler: [
+        'Reproduce el clip y para en cada “eh” o “mmm”. Ampliar la forma de onda del audio en la línea de tiempo ayuda a ver dónde empieza y acaba el sonido.',
+        'Divide el clip justo antes y justo después de la muletilla.',
+        'Borra ese trozo y cierra el hueco para que la palabra siguiente quede pegada.',
+        'Escucha la unión. Si una palabra queda cortada, mueve el corte unos fotogramas.',
+      ],
+      silence: [
+        'Mira la forma de onda: los silencios se ven como tramos planos entre la voz.',
+        'Divide al inicio y al final de cada pausa larga, dejando una respiración corta a cada lado.',
+        'Borra el trozo en silencio y cierra el hueco.',
+        'Vuelve a verlo y recupera las pausas que eran intencionadas.',
+      ],
+      stumble: [
+        'Mira la toma y anota cada sitio donde empezaste de nuevo una frase o repetiste una palabra.',
+        'Quédate con la última versión limpia de la frase y divide alrededor del primer intento.',
+        'Borra el tropiezo y cierra el hueco.',
+        'Revisa la unión: la frase debe sonar como si la hubieras dicho una sola vez.',
+      ],
+      jumpcut: [
+        'Busca los huecos, las muletillas y los titubeos entre frases.',
+        'Divide alrededor de cada uno y bórralo.',
+        'Cierra todos los huecos para que los clips queden seguidos.',
+        'Suaviza los cortes bruscos, por ejemplo con un fundido corto o un ligero zoom.',
+      ],
+      captions: [
+        'Consigue una transcripción del video, escrita a mano o generada.',
+        'Divídela en líneas cortas y ajusta el tiempo de cada línea a la voz.',
+        'Elige un estilo de texto legible en la pantalla del móvil.',
+        'Vuelve a ajustar los tiempos después de cada cambio en el video.',
+      ],
+      audio: [
+        'Busca unos segundos donde solo se oiga el ruido de fondo.',
+        'Usa un efecto de reducción de ruido y ajústalo con ese trozo.',
+        'Añade un de-reverb o un ecualizador para el eco, y un compresor o normalizador para el volumen.',
+        'Escucha con auriculares: limpiar de más hace que la voz suene robótica.',
+      ],
+      talking: [
+        'Corta las pausas largas al principio, al final y entre frases.',
+        'Quita una a una las muletillas y los arranques en falso.',
+        'Limpia el sonido si la sala tenía ruido o eco.',
+        'Añade subtítulos para que el video funcione sin sonido.',
+      ],
+    },
+    handNote: (tool) =>
+      `Esto funciona en cualquier editor de video${tool ? `, incluido ${tool}` : ''}, pero es lento: hay que encontrar cada momento de oído y cortarlo a mano, y cada cambio puede mover lo que viene después. Los editores también añaden herramientas automáticas con el tiempo, así que revisa lo que ofrece tu versión.`,
+    oneTap: 'La forma de un toque con TalkTrim',
+    oneTapIntro: {
+      filler: 'TalkTrim oye las muletillas de tu voz, las tacha en la transcripción y las corta por ti. Funciona en el iPhone y el video nunca sale de tu teléfono.',
+      silence: 'TalkTrim encuentra cada silencio y lo acorta a una pausa natural, para que la charla fluya sin sonar acelerada. Funciona en el iPhone y el video nunca sale de tu teléfono.',
+      stumble: 'TalkTrim detecta los arranques en falso y las palabras repetidas y se queda con la toma limpia. Funciona en el iPhone y el video nunca sale de tu teléfono.',
+      jumpcut: 'TalkTrim hace los jump cuts por ti: quita pausas, muletillas y tropiezos con un toque, y puede suavizar cada corte con un fundido corto. Funciona en el iPhone y el video nunca sale de tu teléfono.',
+      captions: 'TalkTrim escribe subtítulos palabra por palabra a partir de tu voz, con tu estilo, y los mantiene sincronizados con cada corte. Funciona en el iPhone y el video nunca sale de tu teléfono.',
+      audio: 'TalkTrim limpia el sonido en la misma pasada: sin ruido ni eco, voz más clara y volumen parejo. Funciona en el iPhone y el video nunca sale de tu teléfono.',
+      talking: 'TalkTrim hace la primera edición con un toque: silencios, muletillas y tropiezos cortados, sonido limpio y subtítulos listos. Funciona en el iPhone y el video nunca sale de tu teléfono.',
+    },
+    steps: [
+      ['Elige tu video', 'Abre TalkTrim y elige un video hablado de tus fotos.'],
+      ['Toca Crear', 'Deja activado lo que quieres cortar: pausas, muletillas y tropiezos, sonido de estudio, cortes suaves.'],
+      ['Revisa la transcripción', 'Cada corte aparece tachado en el texto. Toca una palabra para recuperarla.'],
+      ['Exporta', 'Guarda el video editado y publícalo donde quieras.'],
+    ],
+    tipsTitle: 'Consejos para un resultado natural',
+    tips: {
+      filler: ['Deja una respiración corta donde estaba la muletilla para que las frases no choquen.', 'Algunas muletillas aportan sentido (“eh… no”): recupéralas.', 'Graba en una sala silenciosa: así se detectan mejor.', 'Mira la edición una vez a velocidad normal antes de publicar.'],
+      silence: ['No quites todas las pausas: una corta después de una idea clave ayuda a que cale.', 'Corta primero el tiempo muerto del principio y del final.', 'Mantén pausas parecidas en todo el video para un ritmo natural.', 'Comprueba que ninguna palabra pierda su primer o último sonido.'],
+      stumble: ['Cuando te equivoques, repite la frase entera: una toma limpia es fácil de conservar.', 'Haz una pausa breve antes de repetir para dejar espacio al corte.', 'Quédate con la versión con más energía, no solo con la última.', 'Lee la transcripción: las repeticiones se ven mejor en texto.'],
+      jumpcut: ['Encuádrate un poco más abierto: un ligero zoom en los cortes parece intencionado.', 'Mantén la posición de la cabeza estable entre tomas.', 'Un fundido corto disimula pequeños saltos de postura.', 'No cortes a mitad de palabra: corta en el silencio entre palabras.'],
+      captions: ['Las líneas cortas de pocas palabras se leen mejor en el móvil.', 'Resalta la palabra que se está diciendo.', 'Aleja los subtítulos de los botones de la app en la parte de abajo.', 'Corrige nombres y marcas una sola vez en la transcripción.'],
+      audio: ['Graba cerca del micrófono: es mejor que cualquier limpieza.', 'Cortinas, alfombras y cojines quitan más eco que cualquier efecto.', 'Limpia el sonido antes de fijar el volumen final.', 'Compara antes y después con auriculares.'],
+      talking: ['Prepara tres ideas clave antes de grabar.', 'Graba de un tirón y deja que la edición arregle los tropiezos.', 'Ilumina tu cara de frente, cerca de una ventana.', 'Añade subtítulos: la mayoría empieza a ver sin sonido.'],
+    },
+    fitTitle: 'Cuándo encaja mejor TalkTrim',
+    fit: 'TalkTrim está hecho para videos hablados: vlogs, tutoriales, reseñas de productos, clases, clips de pódcast y todo lo grabado a cámara. Entiende 99 idiomas, con las muletillas del español afinadas, edita en tu iPhone sin subir el video, y cada corte se puede deshacer en la transcripción.',
+    faqTitle: 'Preguntas frecuentes',
+    faq: (topic, toolName) => {
+      const q = [
+        [`¿Se pueden quitar ${T.es.what[topic.intent]} automáticamente?`, 'Sí. TalkTrim lo hace con un toque en el iPhone y muestra cada cambio en la transcripción para que puedas deshacer cualquiera.'],
+        ['¿Se sube mi video?', 'No. TalkTrim trabaja en tu iPhone; el video nunca se sube.'],
+        ['¿Qué idiomas entiende?', 'El modelo de voz entiende 99 idiomas, con las muletillas afinadas para el español y el inglés, y los sonidos comunes “eh / mmm” en los demás.'],
+      ];
+      if (toolName && !['AI', 'free', 'online', 'iPhone'].includes(toolName)) {
+        q.push([`¿Sigo necesitando ${toolName}?`, `Puedes seguir usando ${toolName} para el resto de la edición. Exporta primero el video recortado desde TalkTrim y luego impórtalo.`]);
+      }
+      return q;
+    },
+    cta: 'Corta las muletillas. Quédate con la historia.',
+    ctaText: 'TalkTrim corta las pausas, las muletillas y los tropiezos de tus videos hablados con un toque, en tu iPhone.',
+    related: 'Guías relacionadas',
+    readGuide: 'Leer guía',
+    updated: 'Actualizado',
+    desc: (title) => `${title}: la forma rápida y la manual, con consejos para un resultado natural. TalkTrim corta muletillas, pausas y tropiezos con un toque en iPhone.`,
+    quick: (topic, toolPhrase) =>
+      `Para quitar ${T.es.what[topic.intent]}${toolPhrase ? ` ${toolPhrase}` : ''}, puedes cortar cada momento a mano en la línea de tiempo o dejar que una app los encuentre. TalkTrim lo hace con un toque en el iPhone y muestra cada corte en la transcripción, para que puedas deshacer cualquiera.`,
   },
 };
 

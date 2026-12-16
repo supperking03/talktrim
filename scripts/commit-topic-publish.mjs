@@ -15,7 +15,7 @@ function git(gitArgs) {
   return r.status ?? 1;
 }
 
-let s = git(['add', '--all', '--', 'data', 'en', 'vi', 'index.html', 'sitemap.xml', 'llms.txt', 'robots.txt', 'site.webmanifest']);
+let s = git(['add', '--all', '--', 'data', 'en', 'es', 'vi', 'index.html', 'sitemap.xml', 'llms.txt', 'robots.txt', 'site.webmanifest']);
 if (s !== 0) process.exit(s);
 s = git(['diff', '--cached', '--quiet']);
 if (s === 0) {

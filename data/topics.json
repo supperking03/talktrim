@@ -148,5 +148,75 @@
     "keyword": "edit video nói chuyện",
     "score": 0,
     "date": "2026-12-16"
+  },
+  {
+    "lang": "es",
+    "slug": "como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video",
+    "intent": "audio",
+    "tool": null,
+    "title": "Cómo quitar el ruido de fondo y el eco de un video",
+    "keyword": "quitar eco video",
+    "score": 93,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "es",
+    "slug": "como-hacer-jump-cuts-en-un-video-hablando-a-camara",
+    "intent": "jumpcut",
+    "tool": null,
+    "title": "Cómo hacer jump cuts en un video hablando a cámara",
+    "keyword": "jump cut video",
+    "score": 87,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "es",
+    "slug": "como-poner-subtitulos-palabra-por-palabra-a-un-video-hablado",
+    "intent": "captions",
+    "tool": null,
+    "title": "Cómo poner subtítulos palabra por palabra a un video hablado",
+    "keyword": "subtitulos automaticos video",
+    "score": 78,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "es",
+    "slug": "como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-en-capcut",
+    "intent": "audio",
+    "tool": "capcut",
+    "title": "Cómo quitar el ruido de fondo y el eco de un video en CapCut",
+    "keyword": "quitar ruido de fondo video capcut",
+    "score": 77,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "es",
+    "slug": "como-quitar-las-muletillas-eh-este-mmm-de-un-video",
+    "intent": "filler",
+    "tool": null,
+    "title": "Cómo quitar las muletillas (eh, este, mmm) de un video",
+    "keyword": "quitar muletillas de un video",
+    "score": 0,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "es",
+    "slug": "como-cortar-los-silencios-y-las-pausas-largas-de-un-video",
+    "intent": "silence",
+    "tool": null,
+    "title": "Cómo cortar los silencios y las pausas largas de un video",
+    "keyword": "quitar silencios de un video",
+    "score": 0,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "es",
+    "slug": "como-editar-rapido-un-video-hablando-a-camara",
+    "intent": "talking",
+    "tool": null,
+    "title": "Cómo editar rápido un video hablando a cámara",
+    "keyword": "editar video hablando a cámara",
+    "score": 0,
+    "date": "2026-12-16"
   }
 ]

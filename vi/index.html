@@ -8,6 +8,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://talk-trim.com/vi/">
 <link rel="alternate" hreflang="en" href="https://talk-trim.com/en/">
+<link rel="alternate" hreflang="es" href="https://talk-trim.com/es/">
 <link rel="alternate" hreflang="vi-VN" href="https://talk-trim.com/vi/">
 <link rel="alternate" hreflang="x-default" href="https://talk-trim.com/en/">
 <link rel="icon" href="/assets/icon.png" type="image/png">
@@ -32,9 +33,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=20261216">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"TalkTrim","url":"https://talk-trim.com","inLanguage":["en","vi-VN"],"publisher":{"@type":"Organization","name":"TalkTrim","url":"https://talk-trim.com","logo":"https://talk-trim.com/assets/icon.png","email":"supperking03@gmail.com"}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TalkTrim","operatingSystem":"iOS","applicationCategory":"MultimediaApplication","description":"TalkTrim cắt khoảng lặng, tiếng đệm (ừm, à) và chỗ nói vấp khỏi video nói chuyện trong 1 chạm, ngay trên iPhone. Sửa bằng chữ, âm thanh studio, phụ đề tự động.","url":"https://talk-trim.com/vi/","image":"https://talk-trim.com/assets/icon.png","publisher":{"@type":"Organization","name":"TalkTrim","url":"https://talk-trim.com","logo":"https://talk-trim.com/assets/icon.png","email":"supperking03@gmail.com"}}</script>
+<link rel="stylesheet" href="/assets/site.css?v=20261216c">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"TalkTrim","url":"https://talk-trim.com","inLanguage":["en","es","vi-VN"],"publisher":{"@type":"Organization","name":"TalkTrim","url":"https://talk-trim.com","logo":"https://talk-trim.com/assets/icon.png","email":"supperking03@gmail.com"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TalkTrim","operatingSystem":"iOS","applicationCategory":"MultimediaApplication","description":"TalkTrim cắt khoảng lặng, tiếng đệm (ừm, à) và chỗ nói vấp khỏi video nói chuyện trong 1 chạm, ngay trên iPhone. Sửa bằng chữ, âm thanh studio, phụ đề tự động.","url":"https://talk-trim.com/vi/","image":"https://talk-trim.com/assets/icon.png","screenshot":["https://talk-trim.com/assets/app/home.webp","https://talk-trim.com/assets/app/working.webp","https://talk-trim.com/assets/app/cuts.webp","https://talk-trim.com/assets/app/captions.webp","https://talk-trim.com/assets/app/sound.webp","https://talk-trim.com/assets/app/customize.webp"],"publisher":{"@type":"Organization","name":"TalkTrim","url":"https://talk-trim.com","logo":"https://talk-trim.com/assets/icon.png","email":"supperking03@gmail.com"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"TalkTrim cắt những gì?","acceptedAnswer":{"@type":"Answer","text":"Khoảng lặng và đoạn ngập ngừng, tiếng đệm như “ừm”, “à”, câu nói lại và từ bị lặp. Mỗi loại bật hoặc tắt được trước khi bắt đầu."}},{"@type":"Question","name":"Video có bị tải lên mạng không?","acceptedAnswer":{"@type":"Answer","text":"Không. TalkTrim chạy mô hình giọng nói ngay trên iPhone, video không rời khỏi máy."}},{"@type":"Question","name":"Có hoàn tác chỗ cắt được không?","acceptedAnswer":{"@type":"Answer","text":"Được. Mỗi chỗ cắt được gạch trong bản chép lời; chạm một chữ để lấy lại."}},{"@type":"Question","name":"App hiểu những ngôn ngữ nào?","acceptedAnswer":{"@type":"Answer","text":"Mô hình giọng nói nghe được 99 ngôn ngữ, có tiếng Việt; từ đệm được tinh chỉnh riêng cho tiếng Anh và tiếng Tây Ban Nha."}},{"@type":"Question","name":"Có bản Android không?","acceptedAnswer":{"@type":"Answer","text":"Chưa có. TalkTrim làm cho iPhone."}}]}</script>
 </head>
 <body>
@@ -45,7 +46,7 @@
     <a href="/vi/guides/">Hướng dẫn</a>
     <a href="/support/">Hỗ trợ</a>
   </nav>
-  <a class="lang" href="/en/" hreflang="en">English</a>
+  <div class="langs"><a href="/en/" hreflang="en" title="English">EN</a><a href="/es/" hreflang="es" title="Español">ES</a><a href="/vi/" hreflang="vi-VN" title="Tiếng Việt" class="on" aria-current="true">VI</a></div>
 </header>
 <main>
 <section class="hero">
@@ -56,20 +57,10 @@
     <div class="cta-row"><span class="store soon" aria-label="Sắp có trên App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg><span><small>Sắp có trên</small>App Store</span></span></div>
     <ul class="chips"><li>1 chạm</li><li>Không tải lên mạng</li><li>99 ngôn ngữ</li><li>Sửa bằng chữ</li></ul>
   </div>
-  <div class="hero-art" aria-hidden="true"><div class="phone back">
-  <div class="screen video">
-    <div class="bar"><span>9:41</span><span class="dots"></span></div>
-    <div class="frame"><div class="face"></div><div class="cap">hôm nay mình sẽ <em>chỉ</em> bạn</div></div>
-    <div class="wave"><span style="height:30%"></span><span style="height:60%"></span><span style="height:80%"></span><span style="height:45%"></span><span style="height:20%"></span><span style="height:8%" class="cut"></span><span style="height:6%" class="cut"></span><span style="height:50%"></span><span style="height:90%"></span><span style="height:70%"></span><span style="height:40%"></span><span style="height:65%"></span><span style="height:30%"></span><span style="height:6%" class="cut"></span><span style="height:5%" class="cut"></span><span style="height:55%"></span><span style="height:85%"></span><span style="height:60%"></span><span style="height:35%"></span><span style="height:75%"></span><span style="height:50%"></span><span style="height:25%"></span><span style="height:7%" class="cut"></span><span style="height:6%" class="cut"></span><span style="height:45%"></span><span style="height:80%"></span><span style="height:55%"></span><span style="height:30%"></span></div>
-    <div class="btn">Tạo</div>
+  <div class="hero-art">
+    <div class="phone side"><div class="screen"><img src="/assets/app/cuts.webp" alt="Phụ đề tự động" loading="lazy" width="540" height="1110"></div></div>
+    <div class="phone main"><div class="screen"><video src="/assets/app/hero.mp4" poster="/assets/app/hero.webp" width="540" height="1046" autoplay muted loop playsinline preload="metadata" aria-label="Xem AI làm việc"></video></div></div>
   </div>
-</div><div class="phone">
-  <div class="screen">
-    <div class="bar"><span>9:41</span><span class="dots"></span></div>
-    <div class="result"><b>−6.3s</b><span>6 ừm · 4 khoảng lặng</span></div>
-    <p class="script">Chào mọi người. <s>Ừm,</s> hôm nay mình <i>…0,9s…</i> sẽ <s>sẽ</s> chỉ các bạn cách <s>à,</s> quay video.</p>
-  </div>
-</div></div>
 </section>
 
 <section class="band" aria-label="Nghe được 99 ngôn ngữ">
@@ -77,24 +68,22 @@
   <div class="marquee"><div class="track"><span>English</span><span>Español</span><span>Tiếng Việt</span><span>中文</span><span>Deutsch</span><span>Русский</span><span>한국어</span><span>Français</span><span>日本語</span><span>Português</span><span>Türkçe</span><span>Polski</span><span>Nederlands</span><span>العربية</span><span>Svenska</span><span>Italiano</span><span>Bahasa Indonesia</span><span>हिन्दी</span><span>Suomi</span><span>עברית</span><span>Українська</span><span>Ελληνικά</span><span>Bahasa Melayu</span><span>Čeština</span><span>Română</span><span>Dansk</span><span>Magyar</span><span>தமிழ்</span><span>Norsk</span><span>ไทย</span><span>English</span><span>Español</span><span>Tiếng Việt</span><span>中文</span><span>Deutsch</span><span>Русский</span><span>한국어</span><span>Français</span><span>日本語</span><span>Português</span><span>Türkçe</span><span>Polski</span><span>Nederlands</span><span>العربية</span><span>Svenska</span><span>Italiano</span><span>Bahasa Indonesia</span><span>हिन्दी</span><span>Suomi</span><span>עברית</span><span>Українська</span><span>Ελληνικά</span><span>Bahasa Melayu</span><span>Čeština</span><span>Română</span><span>Dansk</span><span>Magyar</span><span>தமிழ்</span><span>Norsk</span><span>ไทย</span></div></div>
 </section>
 
-<section class="block">
-  <div class="kicker">Cắt những gì</div>
-  <h2>Mọi thứ làm video chậm lại</h2>
-  <p class="sub">TalkTrim nghe cả video và đánh dấu mọi thay đổi trong bản chép lời, để bạn thấy rõ cắt những gì.</p>
-  <div class="cards three">
-    <article class="card feat">
-      <div class="demo d0" aria-hidden="true"><span>xong rồi</span><i>…1,8s…</i><span>Tiếp</span></div>
-      <h3>Khoảng lặng</h3><p>Khoảng nghỉ dài rút về một nhịp thở tự nhiên, bỏ phần chết ở đầu và cuối.</p>
-    </article>
-    <article class="card feat">
-      <div class="demo d1" aria-hidden="true"><span>Chào,</span><s>ừm,</s><span>hôm nay</span></div>
-      <h3>Tiếng ừm, à</h3><p>Nghe ra tiếng đệm và gạch đi, có tiếng Việt và 99 ngôn ngữ.</p>
-    </article>
-    <article class="card feat">
-      <div class="demo d2" aria-hidden="true"><s>mình sẽ</s><span>mình sẽ chỉ</span></div>
-      <h3>Chỗ nói vấp</h3><p>Câu nói lại và từ bị lặp: giữ lại lần nói sạch.</p>
-    </article>
+<section class="block split media-right">
+  <div>
+    <div class="kicker">Cắt những gì</div>
+    <h2>Mọi thứ làm video chậm lại</h2>
+    <p class="sub">TalkTrim nghe cả video và đánh dấu từng chỗ cắt, để bạn thấy rõ cắt gì và vì sao.</p>
+    <ul class="ticks">
+      <li><h3>Khoảng lặng</h3><p>Khoảng nghỉ dài rút về một nhịp thở tự nhiên, bỏ phần chết ở đầu và cuối.</p></li>
+      <li><h3>Tiếng ừm, à</h3><p>Nghe ra tiếng đệm và gạch đi, trong 99 ngôn ngữ.</p></li>
+      <li><h3>Chỗ nói vấp</h3><p>Câu nói lại và từ bị lặp: giữ lại lần nói sạch.</p></li>
+      <li><h3>Tạp âm và tiếng vang</h3><p>Quạt, xe cộ, phòng vang được lọc trong cùng một lượt.</p></li>
+    </ul>
   </div>
+  <figure class="clip">
+    <video src="/assets/app/before.mp4" poster="/assets/app/before.webp" width="540" height="934" autoplay muted loop playsinline preload="metadata" aria-label="Trước: mọi chỗ cắt được đánh dấu"></video>
+    <figcaption>Trước: mọi chỗ cắt được đánh dấu</figcaption>
+  </figure>
 </section>
 
 <section class="block">
@@ -108,27 +97,24 @@
     <a class="card guide" href="/vi/guides/cach-xoa-tieng-um-a-tu-dem-khoi-video.html"><span class="tag">Tiếng đệm</span><h3>Cách xoá tiếng “ừm, à” (từ đệm) khỏi video</h3><span class="read">Đọc bài →</span></a>
   </div>
 </section>
-<section class="block split">
-  <div>
-    <div class="kicker">Bạn có biết?</div>
-    <h2>Bản dựng vẫn là của bạn</h2>
-    <p class="sub">TalkTrim làm phần nhàm chán, bạn quyết định cuối cùng. Mọi thứ chạy trên iPhone; video không bao giờ được tải lên.</p>
-  </div>
-  <div class="cards two">
-    <article class="card"><h3>Sửa bằng chữ</h3><p>Mỗi chỗ cắt được gạch trong bản chép lời. Chạm một chữ để lấy lại.</p></article>
-    <article class="card"><h3>Âm thanh studio</h3><p>Bỏ tạp âm và tiếng vang, giọng rõ hơn, âm lượng đều.</p></article>
-    <article class="card"><h3>Phụ đề tự động</h3><p>Phụ đề chạy theo từng chữ, theo kiểu bạn chọn, đặt ở đâu cũng được.</p></article>
-    <article class="card"><h3>Mượt chỗ cắt</h3><p>Mờ chuyển ngắn ở mỗi chỗ cắt, jump cut không còn giật.</p></article>
+<section class="block">
+  <div class="kicker">Bạn có biết?</div>
+  <h2>Bản dựng vẫn là của bạn</h2>
+  <p class="sub">Mỗi chỗ cắt được gạch trong bản chép lời: chạm một chữ để lấy lại. Chỗ cắt được làm mờ chuyển ngắn, jump cut không còn giật.</p>
+  <div class="shots">
+    <article><div class="phone"><div class="screen"><img src="/assets/app/captions.webp" alt="Phụ đề tự động" loading="lazy" width="540" height="1110"></div></div><h3>Phụ đề tự động</h3><p>Phụ đề chạy theo từng chữ, theo kiểu bạn chọn, đặt ở đâu cũng được.</p></article>
+    <article><div class="phone"><div class="screen"><img src="/assets/app/sound.webp" alt="Âm thanh studio" loading="lazy" width="540" height="1110"></div></div><h3>Âm thanh studio</h3><p>Bỏ tạp âm và tiếng vang, giọng rõ hơn, âm lượng đều, nhịp nói tự nhiên.</p></article>
+    <article><div class="phone"><div class="screen"><img src="/assets/app/customize.webp" alt="Bạn quyết định" loading="lazy" width="540" height="1110"></div></div><h3>Bạn quyết định</h3><p>Bật hoặc tắt từng loại cắt và chỉnh âm trước khi bắt đầu.</p></article>
   </div>
 </section>
 
 <section class="block" id="how">
   <div class="kicker">Cách dùng</div>
   <h2>Từ bản quay thô đến sẵn sàng đăng</h2>
-  <ol class="steps">
-    <li><span class="num">1</span><h3>Chọn video</h3><p>Chọn một video nói chuyện trong thư viện ảnh.</p></li>
-    <li><span class="num">2</span><h3>Bấm Tạo</h3><p>AI nghe, cắt và lọc âm ngay trước mắt bạn.</p></li>
-    <li><span class="num">3</span><h3>Xem lại và xuất</h3><p>Hoàn tác chỗ cắt bất kỳ trong bản chép lời, rồi lưu video.</p></li>
+  <ol class="shots steps-shots">
+    <li><div class="phone"><div class="screen"><img src="/assets/app/home.webp" alt="Chọn video" loading="lazy" width="540" height="1110"></div></div><span class="num">1</span><h3>Chọn video</h3><p>Chọn một video nói chuyện trong thư viện ảnh.</p></li>
+    <li><div class="phone"><div class="screen"><img src="/assets/app/working.webp" alt="Xem AI làm việc" loading="lazy" width="540" height="1046"></div></div><span class="num">2</span><h3>Xem AI làm việc</h3><p>AI nghe, cắt và lọc âm, đếm từng giây tiết kiệm được.</p></li>
+    <li><div class="phone"><div class="screen"><img src="/assets/app/cuts.webp" alt="Xem lại và xuất" loading="lazy" width="540" height="1110"></div></div><span class="num">3</span><h3>Xem lại và xuất</h3><p>Hoàn tác chỗ cắt bất kỳ trong bản chép lời, rồi lưu video.</p></li>
   </ol>
 </section>
 
@@ -162,6 +148,7 @@
 <footer class="foot">
   <div><a class="brand" href="/vi/"><img src="/assets/icon.png" alt="" width="28" height="28"><span>TalkTrim</span></a></div>
   <nav><a href="/vi/guides/">Hướng dẫn</a><a href="/support/">Hỗ trợ</a><a href="/privacy/">Chính sách quyền riêng tư</a></nav>
+  <nav class="foot-langs"><a href="/en/" hreflang="en">English</a><a href="/es/" hreflang="es">Español</a><a href="/vi/" hreflang="vi-VN">Tiếng Việt</a></nav>
   <p>© 2026 TalkTrim</p>
 </footer>
 </body>

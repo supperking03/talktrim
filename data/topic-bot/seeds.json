@@ -37,6 +37,38 @@
         "remove um and uh from video"
       ]
     },
+    "es": {
+      "hl": "es",
+      "gl": "US",
+      "enabled": true,
+      "queries": [
+        "quitar muletillas de un video",
+        "eliminar muletillas video",
+        "quitar silencios de un video",
+        "cortar silencios video",
+        "eliminar pausas video",
+        "quitar errores de un video",
+        "editar video hablando a camara",
+        "jump cut video",
+        "subtitulos automaticos video",
+        "subtitulos palabra por palabra",
+        "quitar ruido de fondo video",
+        "quitar eco video"
+      ],
+      "suggestTemplates": [
+        "{query}",
+        "{query} capcut",
+        "{query} con ia",
+        "{query} iphone",
+        "{query} gratis",
+        "como {query}"
+      ],
+      "youtubeQueries": [
+        "quitar muletillas video edicion",
+        "cortar silencios video capcut",
+        "quitar ruido de fondo video celular"
+      ]
+    },
     "vi": {
       "hl": "vi",
       "gl": "VN",

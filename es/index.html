@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TalkTrim | Recorta videos con IA: quita muletillas, pausas y errores</title>
+<meta name="description" content="TalkTrim corta los silencios, las muletillas (eh, este, mmm) y los tropiezos de tus videos hablados con un toque, en tu iPhone. Edita con texto, sonido de estudio, subtítulos automáticos.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://talk-trim.com/es/">
+<link rel="alternate" hreflang="en" href="https://talk-trim.com/en/">
+<link rel="alternate" hreflang="es" href="https://talk-trim.com/es/">
+<link rel="alternate" hreflang="vi-VN" href="https://talk-trim.com/vi/">
+<link rel="alternate" hreflang="x-default" href="https://talk-trim.com/en/">
+<link rel="icon" href="/assets/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1C1C24">
+<meta property="og:site_name" content="TalkTrim">
+<meta property="og:locale" content="es_ES">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TalkTrim | Recorta videos con IA: quita muletillas, pausas y errores">
+<meta property="og:description" content="TalkTrim corta los silencios, las muletillas (eh, este, mmm) y los tropiezos de tus videos hablados con un toque, en tu iPhone. Edita con texto, sonido de estudio, subtítulos automáticos.">
+<meta property="og:url" content="https://talk-trim.com/es/">
+<meta property="og:image" content="https://talk-trim.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TalkTrim | Recorta videos con IA: quita muletillas, pausas y errores">
+<meta name="twitter:description" content="TalkTrim corta los silencios, las muletillas (eh, este, mmm) y los tropiezos de tus videos hablados con un toque, en tu iPhone. Edita con texto, sonido de estudio, subtítulos automáticos.">
+<meta name="twitter:image" content="https://talk-trim.com/assets/og.png">
+<link rel="alternate" type="text/plain" title="LLM guide" href="/llms.txt">
+<link rel="privacy-policy" href="/privacy/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=20261216c">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"TalkTrim","url":"https://talk-trim.com","inLanguage":["en","es","vi-VN"],"publisher":{"@type":"Organization","name":"TalkTrim","url":"https://talk-trim.com","logo":"https://talk-trim.com/assets/icon.png","email":"supperking03@gmail.com"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"TalkTrim","operatingSystem":"iOS","applicationCategory":"MultimediaApplication","description":"TalkTrim corta los silencios, las muletillas (eh, este, mmm) y los tropiezos de tus videos hablados con un toque, en tu iPhone. Edita con texto, sonido de estudio, subtítulos automáticos.","url":"https://talk-trim.com/es/","image":"https://talk-trim.com/assets/icon.png","screenshot":["https://talk-trim.com/assets/app/home.webp","https://talk-trim.com/assets/app/working.webp","https://talk-trim.com/assets/app/cuts.webp","https://talk-trim.com/assets/app/captions.webp","https://talk-trim.com/assets/app/sound.webp","https://talk-trim.com/assets/app/customize.webp"],"publisher":{"@type":"Organization","name":"TalkTrim","url":"https://talk-trim.com","logo":"https://talk-trim.com/assets/icon.png","email":"supperking03@gmail.com"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Qué corta TalkTrim?","acceptedAnswer":{"@type":"Answer","text":"Silencios y pausas largas, muletillas como “eh” o “mmm”, arranques en falso y palabras repetidas. Cada cosa se puede activar o desactivar antes de empezar."}},{"@type":"Question","name":"¿Se sube mi video?","acceptedAnswer":{"@type":"Answer","text":"No. TalkTrim ejecuta el modelo de voz en tu iPhone, así que el video nunca sale del teléfono."}},{"@type":"Question","name":"¿Puedo deshacer un corte?","acceptedAnswer":{"@type":"Answer","text":"Sí. Cada corte aparece tachado en la transcripción; toca una palabra para recuperarla."}},{"@type":"Question","name":"¿Qué idiomas entiende?","acceptedAnswer":{"@type":"Answer","text":"El modelo de voz entiende 99 idiomas, con las muletillas afinadas para el español y el inglés."}},{"@type":"Question","name":"¿Hay versión para Android?","acceptedAnswer":{"@type":"Answer","text":"Todavía no. TalkTrim está hecho para iPhone."}}]}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/es/"><img src="/assets/icon.png" alt="" width="34" height="34"><span>TalkTrim</span></a>
+  <nav>
+    <a href="/es/#how">Cómo funciona</a>
+    <a href="/es/guides/">Guías</a>
+    <a href="/support/">Soporte</a>
+  </nav>
+  <div class="langs"><a href="/en/" hreflang="en" title="English">EN</a><a href="/es/" hreflang="es" title="Español" class="on" aria-current="true">ES</a><a href="/vi/" hreflang="vi-VN" title="Tiếng Việt">VI</a></div>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <div class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C12.9 7.2 16.8 11.1 24 12C16.8 12.9 12.9 16.8 12 24C11.1 16.8 7.2 12.9 0 12C7.2 11.1 11.1 7.2 12 0Z"/></svg>Recorte de video con IA · iPhone</div>
+    <h1>Corta las muletillas.<br><em>Quédate con la historia.</em></h1>
+    <p class="lead">Elige un video hablado y toca una vez. TalkTrim corta los silencios, las muletillas y los tropiezos, limpia el sonido y escribe los subtítulos, en tu iPhone.</p>
+    <div class="cta-row"><span class="store soon" aria-label="Muy pronto en el App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg><span><small>Muy pronto en el</small>App Store</span></span></div>
+    <ul class="chips"><li>Un toque</li><li>Sin subir nada</li><li>99 idiomas</li><li>Edita con texto</li></ul>
+  </div>
+  <div class="hero-art">
+    <div class="phone side"><div class="screen"><img src="/assets/app/cuts.webp" alt="Subtítulos automáticos" loading="lazy" width="540" height="1110"></div></div>
+    <div class="phone main"><div class="screen"><video src="/assets/app/hero.mp4" poster="/assets/app/hero.webp" width="540" height="1046" autoplay muted loop playsinline preload="metadata" aria-label="Mira trabajar a la IA"></video></div></div>
+  </div>
+</section>
+
+<section class="band" aria-label="Entiende 99 idiomas">
+  <div class="band-title">Entiende 99 idiomas</div>
+  <div class="marquee"><div class="track"><span>English</span><span>Español</span><span>Tiếng Việt</span><span>中文</span><span>Deutsch</span><span>Русский</span><span>한국어</span><span>Français</span><span>日本語</span><span>Português</span><span>Türkçe</span><span>Polski</span><span>Nederlands</span><span>العربية</span><span>Svenska</span><span>Italiano</span><span>Bahasa Indonesia</span><span>हिन्दी</span><span>Suomi</span><span>עברית</span><span>Українська</span><span>Ελληνικά</span><span>Bahasa Melayu</span><span>Čeština</span><span>Română</span><span>Dansk</span><span>Magyar</span><span>தமிழ்</span><span>Norsk</span><span>ไทย</span><span>English</span><span>Español</span><span>Tiếng Việt</span><span>中文</span><span>Deutsch</span><span>Русский</span><span>한국어</span><span>Français</span><span>日本語</span><span>Português</span><span>Türkçe</span><span>Polski</span><span>Nederlands</span><span>العربية</span><span>Svenska</span><span>Italiano</span><span>Bahasa Indonesia</span><span>हिन्दी</span><span>Suomi</span><span>עברית</span><span>Українська</span><span>Ελληνικά</span><span>Bahasa Melayu</span><span>Čeština</span><span>Română</span><span>Dansk</span><span>Magyar</span><span>தமிழ்</span><span>Norsk</span><span>ไทย</span></div></div>
+</section>
+
+<section class="block split media-right">
+  <div>
+    <div class="kicker">Qué corta</div>
+    <h2>Todo lo que hace lento tu video</h2>
+    <p class="sub">TalkTrim escucha todo el video y marca cada corte, para que veas exactamente qué se va y por qué.</p>
+    <ul class="ticks">
+      <li><h3>Silencios</h3><p>Las pausas largas se acortan a una respiración natural; fuera el tiempo muerto del principio y del final.</p></li>
+      <li><h3>Muletillas</h3><p>“Eh”, “este”, “mmm”: detectadas y tachadas, afinadas para el español y el inglés.</p></li>
+      <li><h3>Tropiezos</h3><p>Arranques en falso y palabras repetidas: se queda la toma limpia.</p></li>
+      <li><h3>Ruido y eco</h3><p>Ventiladores, tráfico y salas con eco, limpios en la misma pasada.</p></li>
+    </ul>
+  </div>
+  <figure class="clip">
+    <video src="/assets/app/before.mp4" poster="/assets/app/before.webp" width="540" height="934" autoplay muted loop playsinline preload="metadata" aria-label="Antes: cada corte marcado"></video>
+    <figcaption>Antes: cada corte marcado</figcaption>
+  </figure>
+</section>
+
+<section class="block">
+  <div class="row-head"><div><div class="kicker">Guías</div><h2>Guías para editar videos hablados</h2><p class="sub">Respuestas paso a paso a lo que más buscan los creadores.</p></div><a class="more" href="/es/guides/">Ver todo →</a></div>
+  <div class="cards guides">
+    <a class="card guide" href="/es/guides/como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video.html"><span class="tag">Sonido</span><h3>Cómo quitar el ruido de fondo y el eco de un video</h3><span class="read">Leer guía →</span></a>
+    <a class="card guide" href="/es/guides/como-hacer-jump-cuts-en-un-video-hablando-a-camara.html"><span class="tag">Jump cuts</span><h3>Cómo hacer jump cuts en un video hablando a cámara</h3><span class="read">Leer guía →</span></a>
+    <a class="card guide" href="/es/guides/como-poner-subtitulos-palabra-por-palabra-a-un-video-hablado.html"><span class="tag">Subtítulos</span><h3>Cómo poner subtítulos palabra por palabra a un video hablado</h3><span class="read">Leer guía →</span></a>
+    <a class="card guide" href="/es/guides/como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-en-capcut.html"><span class="tag">Sonido</span><h3>Cómo quitar el ruido de fondo y el eco de un video en CapCut</h3><span class="read">Leer guía →</span></a>
+    <a class="card guide" href="/es/guides/como-quitar-las-muletillas-eh-este-mmm-de-un-video.html"><span class="tag">Muletillas</span><h3>Cómo quitar las muletillas (eh, este, mmm) de un video</h3><span class="read">Leer guía →</span></a>
+    <a class="card guide" href="/es/guides/como-cortar-los-silencios-y-las-pausas-largas-de-un-video.html"><span class="tag">Silencios</span><h3>Cómo cortar los silencios y las pausas largas de un video</h3><span class="read">Leer guía →</span></a>
+  </div>
+</section>
+<section class="block">
+  <div class="kicker">¿Sabías que…?</div>
+  <h2>La edición sigue siendo tuya</h2>
+  <p class="sub">Cada corte aparece tachado en la transcripción: toca una palabra para recuperarla. Los cortes se funden con una transición corta, así los jump cuts no saltan.</p>
+  <div class="shots">
+    <article><div class="phone"><div class="screen"><img src="/assets/app/captions.webp" alt="Subtítulos automáticos" loading="lazy" width="540" height="1110"></div></div><h3>Subtítulos automáticos</h3><p>Subtítulos palabra por palabra con tu estilo, donde quieras en el video.</p></article>
+    <article><div class="phone"><div class="screen"><img src="/assets/app/sound.webp" alt="Sonido de estudio" loading="lazy" width="540" height="1110"></div></div><h3>Sonido de estudio</h3><p>Sin ruido ni eco, voz más clara, volumen parejo y un ritmo natural.</p></article>
+    <article><div class="phone"><div class="screen"><img src="/assets/app/customize.webp" alt="Tú decides" loading="lazy" width="540" height="1110"></div></div><h3>Tú decides</h3><p>Activa o desactiva cada corte y cada arreglo de sonido antes de empezar.</p></article>
+  </div>
+</section>
+
+<section class="block" id="how">
+  <div class="kicker">Cómo funciona</div>
+  <h2>De la toma en bruto a listo para publicar</h2>
+  <ol class="shots steps-shots">
+    <li><div class="phone"><div class="screen"><img src="/assets/app/home.webp" alt="Elige tu video" loading="lazy" width="540" height="1110"></div></div><span class="num">1</span><h3>Elige tu video</h3><p>Escoge un video hablado de tus fotos.</p></li>
+    <li><div class="phone"><div class="screen"><img src="/assets/app/working.webp" alt="Mira trabajar a la IA" loading="lazy" width="540" height="1046"></div></div><span class="num">2</span><h3>Mira trabajar a la IA</h3><p>Escucha, corta y limpia, y cuenta cada segundo ahorrado.</p></li>
+    <li><div class="phone"><div class="screen"><img src="/assets/app/cuts.webp" alt="Revisa y exporta" loading="lazy" width="540" height="1110"></div></div><span class="num">3</span><h3>Revisa y exporta</h3><p>Deshaz cualquier corte en la transcripción y guarda el video.</p></li>
+  </ol>
+</section>
+
+<section class="block">
+  <div class="kicker">Por qué lo usan los creadores</div>
+  <h2>Por qué TalkTrim</h2>
+  <div class="cards two">
+    <article class="card"><h3>Más rápido que cortar a mano</h3><p>Buscar cada muletilla en la línea de tiempo lleva horas. TalkTrim lo hace en una pasada.</p></article>
+    <article class="card"><h3>Privado desde el diseño</h3><p>El modelo de voz funciona en tu iPhone. No se sube nada.</p></article>
+    <article class="card"><h3>Natural, no robótico</h3><p>Las pausas se acortan, no se borran; los cortes caen en el silencio entre palabras.</p></article>
+    <article class="card"><h3>Hecho para videos hablados</h3><p>Vlogs, tutoriales, reseñas, clases y clips de pódcast.</p></article>
+  </div>
+</section>
+
+<section class="cta-card">
+  <img src="/assets/icon.png" alt="" width="72" height="72">
+  <h2>Corta las muletillas. Quédate con la historia.</h2>
+  <p>Un toque de la toma en bruto a un video hablado limpio y con subtítulos.</p>
+  <span class="store soon big" aria-label="Muy pronto en el App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg><span><small>Muy pronto en el</small>App Store</span></span>
+</section>
+
+<section class="block faq">
+  <h2>Preguntas</h2>
+  <details><summary>¿Qué corta TalkTrim?</summary><p>Silencios y pausas largas, muletillas como “eh” o “mmm”, arranques en falso y palabras repetidas. Cada cosa se puede activar o desactivar antes de empezar.</p></details>
+  <details><summary>¿Se sube mi video?</summary><p>No. TalkTrim ejecuta el modelo de voz en tu iPhone, así que el video nunca sale del teléfono.</p></details>
+  <details><summary>¿Puedo deshacer un corte?</summary><p>Sí. Cada corte aparece tachado en la transcripción; toca una palabra para recuperarla.</p></details>
+  <details><summary>¿Qué idiomas entiende?</summary><p>El modelo de voz entiende 99 idiomas, con las muletillas afinadas para el español y el inglés.</p></details>
+  <details><summary>¿Hay versión para Android?</summary><p>Todavía no. TalkTrim está hecho para iPhone.</p></details>
+</section>
+</main>
+<footer class="foot">
+  <div><a class="brand" href="/es/"><img src="/assets/icon.png" alt="" width="28" height="28"><span>TalkTrim</span></a></div>
+  <nav><a href="/es/guides/">Guías</a><a href="/support/">Soporte</a><a href="/privacy/">Política de privacidad</a></nav>
+  <nav class="foot-langs"><a href="/en/" hreflang="en">English</a><a href="/es/" hreflang="es">Español</a><a href="/vi/" hreflang="vi-VN">Tiếng Việt</a></nav>
+  <p>© 2026 TalkTrim</p>
+</footer>
+</body>
+</html>

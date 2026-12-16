@@ -2,7 +2,7 @@
 
 Finds what people search for around editing talking videos and turns it into guide drafts.
 
-1. `scripts/run-topic-bot.mjs` asks Google Suggest (per market in `seeds.json`) and YouTube search,
+1. `scripts/run-topic-bot.mjs` asks Google Suggest (per market in `seeds.json`: en, es, vi) and YouTube search,
    sorts each suggestion into an intent (filler, silence, stumble, jumpcut, captions, audio, talking)
    and a tool (CapCut, Premiere, TikTok, free…), scores the combination by how often it comes up,
    and writes `drafts/DATE.json` + `drafts/DATE.md`. Topics already in `data/topics.json` are skipped.
