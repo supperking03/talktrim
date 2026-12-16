@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.talktrim.topic-bot</string>
+
+    <!-- Keep the executable copy in ~/.bubu, same pattern as the Watt Audio bots.
+         macOS launchd can be weird with background scripts inside Downloads. -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/kelvin/.bubu/talktrim-topic-bot.sh</string>
+    </array>
+
+    <!-- Three runs per day at 10:00, 15:00 and 20:00 Vietnam time so the two markets
+         (en, vi) get published more often. If the Mac is asleep, launchd
+         usually runs one missed interval shortly after wake. -->
+    <key>StartCalendarInterval</key>
+    <array>
+        <dict>
+            <key>Hour</key><integer>10</integer>
+            <key>Minute</key><integer>30</integer>
+        </dict>
+        <dict>
+            <key>Hour</key><integer>15</integer>
+            <key>Minute</key><integer>30</integer>
+        </dict>
+        <dict>
+            <key>Hour</key><integer>20</integer>
+            <key>Minute</key><integer>30</integer>
+        </dict>
+    </array>
+
+    <key>StandardOutPath</key>
+    <string>/Users/kelvin/.bubu/talktrim-topic-bot-launchd.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/kelvin/.bubu/talktrim-topic-bot-launchd.log</string>
+</dict>
+</plist>

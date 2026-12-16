@@ -1,0 +1,152 @@
+[
+  {
+    "lang": "en",
+    "slug": "how-to-remove-filler-words-um-uh-from-a-video",
+    "intent": "filler",
+    "tool": null,
+    "title": "How to Remove Filler Words (Um, Uh) from a Video",
+    "keyword": "what is uhs",
+    "score": 93,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "vi",
+    "slug": "cach-loc-tap-am-va-tieng-vang-trong-video",
+    "intent": "audio",
+    "tool": null,
+    "title": "Cách lọc tạp âm và tiếng vang trong video",
+    "keyword": "lọc tạp âm video",
+    "score": 93,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "en",
+    "slug": "how-to-cut-silences-and-long-pauses-from-a-video",
+    "intent": "silence",
+    "tool": null,
+    "title": "How to Cut Silences and Long Pauses from a Video",
+    "keyword": "cut silence from video",
+    "score": 87,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "en",
+    "slug": "how-to-add-word-by-word-captions-to-a-talking-video-in-capcut",
+    "intent": "captions",
+    "tool": "capcut",
+    "title": "How to Add Word-by-Word Captions to a Talking Video in CapCut",
+    "keyword": "word by word captions capcut",
+    "score": 86,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "en",
+    "slug": "how-to-remove-background-noise-and-echo-from-a-video-on-iphone",
+    "intent": "audio",
+    "tool": "iphone",
+    "title": "How to Remove Background Noise and Echo from a Video on iPhone",
+    "keyword": "remove echo from video iphone",
+    "score": 86,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "en",
+    "slug": "how-to-remove-background-noise-and-echo-from-a-video-in-capcut",
+    "intent": "audio",
+    "tool": "capcut",
+    "title": "How to Remove Background Noise and Echo from a Video in CapCut",
+    "keyword": "remove echo from video capcut",
+    "score": 86,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "en",
+    "slug": "how-to-cut-silences-and-long-pauses-from-a-video-in-capcut",
+    "intent": "silence",
+    "tool": "capcut",
+    "title": "How to Cut Silences and Long Pauses from a Video in CapCut",
+    "keyword": "cut silence from video capcut",
+    "score": 83,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "en",
+    "slug": "how-to-edit-a-talking-head-video-fast",
+    "intent": "talking",
+    "tool": null,
+    "title": "How to Edit a Talking Head Video Fast",
+    "keyword": "talking video maker",
+    "score": 81,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "vi",
+    "slug": "cach-them-phu-de-chay-theo-tung-chu-cho-video-bang-ai",
+    "intent": "captions",
+    "tool": "ai",
+    "title": "Cách thêm phụ đề chạy theo từng chữ cho video bằng AI",
+    "keyword": "phụ đề tự động video",
+    "score": 81,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "vi",
+    "slug": "cach-loc-tap-am-va-tieng-vang-trong-video-tren-capcut",
+    "intent": "audio",
+    "tool": "capcut",
+    "title": "Cách lọc tạp âm và tiếng vang trong video trên CapCut",
+    "keyword": "lọc tạp âm video capcut",
+    "score": 80,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "vi",
+    "slug": "cach-loc-tap-am-va-tieng-vang-trong-video-tren-iphone",
+    "intent": "audio",
+    "tool": "iphone",
+    "title": "Cách lọc tạp âm và tiếng vang trong video trên iPhone",
+    "keyword": "lọc tạp âm video trên iphone",
+    "score": 71,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "vi",
+    "slug": "cach-them-phu-de-chay-theo-tung-chu-cho-video-dang-youtube",
+    "intent": "captions",
+    "tool": "youtube",
+    "title": "Cách thêm phụ đề chạy theo từng chữ cho video đăng YouTube",
+    "keyword": "phụ đề tự động cho video youtube",
+    "score": 56,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "vi",
+    "slug": "cach-xoa-tieng-um-a-tu-dem-khoi-video",
+    "intent": "filler",
+    "tool": null,
+    "title": "Cách xoá tiếng “ừm, à” (từ đệm) khỏi video",
+    "keyword": "xoá tiếng ừm à trong video",
+    "score": 0,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "vi",
+    "slug": "cach-cat-khoang-lang-va-doan-ngap-ngung-trong-video",
+    "intent": "silence",
+    "tool": null,
+    "title": "Cách cắt khoảng lặng và đoạn ngập ngừng trong video",
+    "keyword": "cắt khoảng lặng video",
+    "score": 0,
+    "date": "2026-12-16"
+  },
+  {
+    "lang": "vi",
+    "slug": "cach-edit-video-noi-chuyen-talking-head-that-nhanh",
+    "intent": "talking",
+    "tool": null,
+    "title": "Cách edit video nói chuyện (talking head) thật nhanh",
+    "keyword": "edit video nói chuyện",
+    "score": 0,
+    "date": "2026-12-16"
+  }
+]

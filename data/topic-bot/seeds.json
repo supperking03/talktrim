@@ -1,0 +1,77 @@
+{
+  "markets": {
+    "en": {
+      "hl": "en",
+      "gl": "US",
+      "enabled": true,
+      "queries": [
+        "remove filler words from video",
+        "remove um from video",
+        "remove ums and uhs",
+        "cut silence from video",
+        "remove pauses from video",
+        "remove dead air from video",
+        "remove mistakes from video",
+        "remove stutter from video",
+        "jump cut talking head",
+        "auto jump cut",
+        "edit talking head video",
+        "talking video editor",
+        "auto captions talking video",
+        "word by word captions",
+        "remove background noise from video",
+        "remove echo from video"
+      ],
+      "suggestTemplates": [
+        "{query}",
+        "{query} ai",
+        "{query} iphone",
+        "{query} capcut",
+        "{query} free",
+        "how to {query}"
+      ],
+      "youtubeQueries": [
+        "remove filler words video editing",
+        "cut silence talking head video",
+        "jump cut tutorial talking head",
+        "remove um and uh from video"
+      ]
+    },
+    "vi": {
+      "hl": "vi",
+      "gl": "VN",
+      "enabled": true,
+      "queries": [
+        "cắt khoảng lặng video",
+        "cắt im lặng trong video",
+        "xoá tiếng ừm à trong video",
+        "xoá từ đệm trong video",
+        "cắt chỗ nói vấp",
+        "cắt jump cut",
+        "edit video nói chuyện",
+        "edit video talking head",
+        "phụ đề tự động video",
+        "chèn phụ đề chạy chữ",
+        "lọc tạp âm video",
+        "lọc tiếng vang video",
+        "cắt khoảng lặng",
+        "xoá khoảng lặng",
+        "cắt đoạn im lặng",
+        "xoá tiếng ừm",
+        "bỏ tiếng ừm à"
+      ],
+      "suggestTemplates": [
+        "{query}",
+        "{query} capcut",
+        "{query} bằng ai",
+        "{query} trên iphone",
+        "cách {query}"
+      ],
+      "youtubeQueries": [
+        "cắt khoảng lặng video capcut",
+        "edit video nói chuyện nhanh",
+        "lọc tạp âm video điện thoại"
+      ]
+    }
+  }
+}
