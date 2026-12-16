@@ -262,6 +262,11 @@ function phone(name, { video = false, cls = '', alt = '' } = {}) {
   return `<div class="phone${cls ? ` ${cls}` : ''}"><div class="screen">${screen}</div></div>`;
 }
 
+/** Google Tag Manager container: GA4 and any other tags are set up inside it. */
+const GTM_ID = 'GTM-TPWNJVKB';
+const GTM_HEAD = `<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${GTM_ID}');</script>`;
+const GTM_BODY = `<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=${GTM_ID}" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>`;
+
 function head({ lang, title, desc, url, type = 'website', ld = [], alternates = null, image = `${SITE}/assets/og.png` }) {
   const alt = alternates
     ? Object.entries(alternates)
@@ -272,6 +277,7 @@ function head({ lang, title, desc, url, type = 'website', ld = [], alternates = 
 <html lang="${lang}">
 <head>
 <meta charset="utf-8">
+${GTM_HEAD}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
@@ -307,7 +313,8 @@ ${ld.map((o) => `<script type="application/ld+json">${json(o)}</script>`).join('
 
 function header(lang, active = '') {
   const t = HOME[lang];
-  return `<header class="top">
+  return `${GTM_BODY}
+<header class="top">
   <a class="brand" href="/${lang}/"><img src="/assets/icon.png" alt="" width="34" height="34"><span>${BRAND}</span></a>
   <nav>
     <a href="/${lang}/#how"${active === 'how' ? ' class="on"' : ''}>${esc(t.nav.how)}</a>
