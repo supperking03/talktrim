@@ -258,5 +258,25 @@
     "keyword": "quitar ruido de fondo video ai",
     "score": 69,
     "date": "2026-12-16"
+  },
+  {
+    "lang": "en",
+    "slug": "how-to-remove-background-noise-and-echo-from-a-video-for-free",
+    "intent": "audio",
+    "tool": "free",
+    "title": "How to Remove Background Noise and Echo from a Video for free",
+    "keyword": "reduce echo in video free",
+    "score": 78,
+    "date": "2026-12-17"
+  },
+  {
+    "lang": "es",
+    "slug": "como-poner-subtitulos-palabra-por-palabra-a-un-video-hablado-en-capcut",
+    "intent": "captions",
+    "tool": "capcut",
+    "title": "Cómo poner subtítulos palabra por palabra a un video hablado en CapCut",
+    "keyword": "subtitulos palabra por palabra capcut",
+    "score": 68,
+    "date": "2026-12-17"
   }
 ]

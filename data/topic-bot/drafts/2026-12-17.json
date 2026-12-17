@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-17",
+  "asked": 253,
+  "failed": 0,
+  "candidates": [
+    {
+      "lang": "en",
+      "intent": "audio",
+      "tool": "free",
+      "title": "How to Remove Background Noise and Echo from a Video for free",
+      "slug": "how-to-remove-background-noise-and-echo-from-a-video-for-free",
+      "keyword": "reduce echo in video free",
+      "score": 78,
+      "google": 22,
+      "youtube": 0,
+      "queries": [
+        "reduce echo in video free",
+        "remove echo from video free",
+        "remove echo from video online free",
+        "remove echo from video free online",
+        "free app to remove echo from video",
+        "how to remove echo from audio free",
+        "how to remove echo from video free",
+        "remove background noise from video free"
+      ]
+    },
+    {
+      "lang": "en",
+      "intent": "audio",
+      "tool": "ai",
+      "title": "How to Remove Background Noise and Echo from a Video with AI",
+      "slug": "how-to-remove-background-noise-and-echo-from-a-video-with-ai",
+      "keyword": "remove echo from video ai",
+      "score": 78,
+      "google": 11,
+      "youtube": 0,
+      "queries": [
+        "remove echo from video ai",
+        "ai tool to remove echo from video",
+        "reduce background noise in video ai",
+        "remove background noise from video ai",
+        "remove background noise from video no ai",
+        "can ai remove background noise from video",
+        "remove background noise from video ai free",
+        "remove background noise from video ai tool"
+      ]
+    },
+    {
+      "lang": "es",
+      "intent": "captions",
+      "tool": "capcut",
+      "title": "Cómo poner subtítulos palabra por palabra a un video hablado en CapCut",
+      "slug": "como-poner-subtitulos-palabra-por-palabra-a-un-video-hablado-en-capcut",
+      "keyword": "subtitulos palabra por palabra capcut",
+      "score": 68,
+      "google": 5,
+      "youtube": 0,
+      "queries": [
+        "subtitulos palabra por palabra capcut",
+        "subtitulos automaticos para videos capcut",
+        "poner subtitulos automaticos a un video capcut",
+        "como poner subtitulos palabra por palabra en capcut",
+        "como poner subtitulos automaticos a un video en capcut"
+      ]
+    },
+    {
+      "lang": "en",
+      "intent": "silence",
+      "tool": "free",
+      "title": "How to Cut Silences and Long Pauses from a Video for free",
+      "slug": "how-to-cut-silences-and-long-pauses-from-a-video-for-free",
+      "keyword": "cut silence from video free",
+      "score": 66,
+      "google": 6,
+      "youtube": 0,
+      "queries": [
+        "cut silence from video free",
+        "remove pauses from video free",
+        "remove silence from video free",
+        "remove pauses from video online free",
+        "remove silence from video online free",
+        "remove silence from video free online"
+      ]
+    },
+    {
+      "lang": "en",
+      "intent": "silence",
+      "tool": "ai",
+      "title": "How to Cut Silences and Long Pauses from a Video with AI",
+      "slug": "how-to-cut-silences-and-long-pauses-from-a-video-with-ai",
+      "keyword": "auto cut silence video free",
+      "score": 66,
+      "google": 6,
+      "youtube": 0,
+      "queries": [
+        "auto cut silence video free",
+        "remove pauses from video ai",
+        "remove silence from video ai",
+        "automatically remove silence from video free",
+        "how to remove silence from a video automatically",
+        "automatically remove silence from video free online"
+      ]
+    },
+    {
+      "lang": "en",
+      "intent": "jumpcut",
+      "tool": "ai",
+      "title": "How to Make Jump Cuts in a Talking Video with AI",
+      "slug": "how-to-make-jump-cuts-in-a-talking-video-with-ai",
+      "keyword": "auto jump cut",
+      "score": 60,
+      "google": 5,
+      "youtube": 0,
+      "queries": [
+        "auto jump cut",
+        "auto jump cut ai",
+        "automatic jump cuts",
+        "auto jump cut editor",
+        "automatic jump cut video"
+      ]
+    },
+    {
+      "lang": "en",
+      "intent": "filler",
+      "tool": "premiere",
+      "title": "How to Remove Filler Words (Um, Uh) from a Video in Premiere Pro",
+      "slug": "how-to-remove-filler-words-um-uh-from-a-video-in-premiere-pro",
+      "keyword": "remove filler words from video premiere pro",
+      "score": 59,
+      "google": 1,
+      "youtube": 5,
+      "queries": [
+        "remove filler words from video premiere pro"
+      ]
+    },
+    {
+      "lang": "es",
+      "intent": "silence",
+      "tool": "capcut",
+      "title": "Cómo cortar los silencios y las pausas largas de un video en CapCut",
+      "slug": "como-cortar-los-silencios-y-las-pausas-largas-de-un-video-en-capcut",
+      "keyword": "como quitar los silencios de un video en capcut",
+      "score": 59,
+      "google": 1,
+      "youtube": 12,
+      "queries": [
+        "como quitar los silencios de un video en capcut"
+      ]
+    },
+    {
+      "lang": "vi",
+      "intent": "silence",
+      "tool": "capcut",
+      "title": "Cách cắt khoảng lặng và đoạn ngập ngừng trong video trên CapCut",
+      "slug": "cach-cat-khoang-lang-va-doan-ngap-ngung-trong-video-tren-capcut",
+      "keyword": "cắt khoảng lặng trong capcut",
+      "score": 59,
+      "google": 2,
+      "youtube": 3,
+      "queries": [
+        "cắt khoảng lặng trong capcut",
+        "cách cắt khoảng lặng trong capcut"
+      ]
+    },
+    {
+      "lang": "vi",
+      "intent": "audio",
+      "tool": "free",
+      "title": "Cách lọc tạp âm và tiếng vang trong video miễn phí",
+      "slug": "cach-loc-tap-am-va-tieng-vang-trong-video-mien-phi",
+      "keyword": "lọc tạp âm video free",
+      "score": 57,
+      "google": 4,
+      "youtube": 1,
+      "queries": [
+        "lọc tạp âm video free",
+        "cách lọc tạp âm video miễn phí",
+        "lọc tạp âm video online miễn phí",
+        "lọc tạp âm video trên điện thoại miễn phí"
+      ]
+    },
+    {
+      "lang": "en",
+      "intent": "silence",
+      "tool": "premiere",
+      "title": "How to Cut Silences and Long Pauses from a Video in Premiere Pro",
+      "slug": "how-to-cut-silences-and-long-pauses-from-a-video-in-premiere-pro",
+      "keyword": "remove pauses from video premiere pro",
+      "score": 56,
+      "google": 3,
+      "youtube": 0,
+      "queries": [
+        "remove pauses from video premiere pro",
+        "remove silence from video premiere pro",
+        "how to remove silence from video in premiere pro"
+      ]
+    },
+    {
+      "lang": "en",
+      "intent": "audio",
+      "tool": "premiere",
+      "title": "How to Remove Background Noise and Echo from a Video in Premiere Pro",
+      "slug": "how-to-remove-background-noise-and-echo-from-a-video-in-premiere-pro",
+      "keyword": "remove echo from video premiere pro",
+      "score": 56,
+      "google": 3,
+      "youtube": 0,
+      "queries": [
+        "remove echo from video premiere pro",
+        "how to remove echo from video in premiere pro",
+        "how to remove background noise from video in premiere pro"
+      ]
+    }
+  ]
+}

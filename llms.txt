@@ -17,6 +17,7 @@
 - [Privacy Policy](https://talk-trim.com/privacy/)
 
 ## Guides
+- [How to Remove Background Noise and Echo from a Video for free](https://talk-trim.com/en/guides/how-to-remove-background-noise-and-echo-from-a-video-for-free.html)
 - [How to Remove Filler Words (Um, Uh) from a Video](https://talk-trim.com/en/guides/how-to-remove-filler-words-um-uh-from-a-video.html)
 - [How to Cut Silences and Long Pauses from a Video](https://talk-trim.com/en/guides/how-to-cut-silences-and-long-pauses-from-a-video.html)
 - [How to Add Word-by-Word Captions to a Talking Video in CapCut](https://talk-trim.com/en/guides/how-to-add-word-by-word-captions-to-a-talking-video-in-capcut.html)
@@ -26,6 +27,7 @@
 - [How to Edit a Talking Head Video Fast](https://talk-trim.com/en/guides/how-to-edit-a-talking-head-video-fast.html)
 - [How to Edit a Talking Head Video Fast with AI](https://talk-trim.com/en/guides/how-to-edit-a-talking-head-video-fast-with-ai.html)
 - [How to Remove Background Noise and Echo from a Video](https://talk-trim.com/en/guides/how-to-remove-background-noise-and-echo-from-a-video.html)
+- [Cómo poner subtítulos palabra por palabra a un video hablado en CapCut](https://talk-trim.com/es/guides/como-poner-subtitulos-palabra-por-palabra-a-un-video-hablado-en-capcut.html)
 - [Cómo quitar el ruido de fondo y el eco de un video](https://talk-trim.com/es/guides/como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video.html)
 - [Cómo hacer jump cuts en un video hablando a cámara](https://talk-trim.com/es/guides/como-hacer-jump-cuts-en-un-video-hablando-a-camara.html)
 - [Cómo quitar el ruido de fondo y el eco de un video gratis](https://talk-trim.com/es/guides/como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-gratis.html)
