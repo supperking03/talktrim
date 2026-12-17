@@ -278,5 +278,15 @@
     "keyword": "subtitulos palabra por palabra capcut",
     "score": 68,
     "date": "2026-12-17"
+  },
+  {
+    "lang": "en",
+    "slug": "how-to-remove-background-noise-and-echo-from-a-video-with-ai",
+    "intent": "audio",
+    "tool": "ai",
+    "title": "How to Remove Background Noise and Echo from a Video with AI",
+    "keyword": "remove echo from video ai",
+    "score": 78,
+    "date": "2026-12-17"
   }
 ]
