@@ -1,29 +1,8 @@
 {
   "date": "2026-12-17",
   "asked": 253,
-  "failed": 0,
+  "failed": 9,
   "candidates": [
-    {
-      "lang": "en",
-      "intent": "audio",
-      "tool": "ai",
-      "title": "How to Remove Background Noise and Echo from a Video with AI",
-      "slug": "how-to-remove-background-noise-and-echo-from-a-video-with-ai",
-      "keyword": "remove echo from video ai",
-      "score": 78,
-      "google": 11,
-      "youtube": 0,
-      "queries": [
-        "remove echo from video ai",
-        "ai tool to remove echo from video",
-        "reduce background noise in video ai",
-        "remove background noise from video ai",
-        "remove background noise from video no ai",
-        "can ai remove background noise from video",
-        "remove background noise from video ai free",
-        "remove background noise from video ai tool"
-      ]
-    },
     {
       "lang": "en",
       "intent": "silence",
@@ -103,41 +82,9 @@
       "keyword": "como quitar los silencios de un video en capcut",
       "score": 59,
       "google": 1,
-      "youtube": 12,
+      "youtube": 13,
       "queries": [
         "como quitar los silencios de un video en capcut"
-      ]
-    },
-    {
-      "lang": "vi",
-      "intent": "silence",
-      "tool": "capcut",
-      "title": "Cách cắt khoảng lặng và đoạn ngập ngừng trong video trên CapCut",
-      "slug": "cach-cat-khoang-lang-va-doan-ngap-ngung-trong-video-tren-capcut",
-      "keyword": "cắt khoảng lặng trong capcut",
-      "score": 59,
-      "google": 2,
-      "youtube": 3,
-      "queries": [
-        "cắt khoảng lặng trong capcut",
-        "cách cắt khoảng lặng trong capcut"
-      ]
-    },
-    {
-      "lang": "vi",
-      "intent": "audio",
-      "tool": "free",
-      "title": "Cách lọc tạp âm và tiếng vang trong video miễn phí",
-      "slug": "cach-loc-tap-am-va-tieng-vang-trong-video-mien-phi",
-      "keyword": "lọc tạp âm video free",
-      "score": 57,
-      "google": 4,
-      "youtube": 1,
-      "queries": [
-        "lọc tạp âm video free",
-        "cách lọc tạp âm video miễn phí",
-        "lọc tạp âm video online miễn phí",
-        "lọc tạp âm video trên điện thoại miễn phí"
       ]
     },
     {
@@ -157,38 +104,6 @@
       ]
     },
     {
-      "lang": "en",
-      "intent": "audio",
-      "tool": "premiere",
-      "title": "How to Remove Background Noise and Echo from a Video in Premiere Pro",
-      "slug": "how-to-remove-background-noise-and-echo-from-a-video-in-premiere-pro",
-      "keyword": "remove echo from video premiere pro",
-      "score": 56,
-      "google": 3,
-      "youtube": 0,
-      "queries": [
-        "remove echo from video premiere pro",
-        "how to remove echo from video in premiere pro",
-        "how to remove background noise from video in premiere pro"
-      ]
-    },
-    {
-      "lang": "en",
-      "intent": "audio",
-      "tool": "davinci",
-      "title": "How to Remove Background Noise and Echo from a Video in DaVinci Resolve",
-      "slug": "how-to-remove-background-noise-and-echo-from-a-video-in-davinci-resolve",
-      "keyword": "remove echo from video davinci resolve",
-      "score": 56,
-      "google": 3,
-      "youtube": 0,
-      "queries": [
-        "remove echo from video davinci resolve",
-        "how to remove echo from video in davinci resolve",
-        "how to remove background noise from video davinci resolve"
-      ]
-    },
-    {
       "lang": "es",
       "intent": "captions",
       "tool": "premiere",
@@ -202,6 +117,87 @@
         "subtitulos palabra por palabra premiere",
         "como hacer subtitulos palabra por palabra en premiere",
         "como poner subtitulos automaticos a un video en premiere"
+      ]
+    },
+    {
+      "lang": "es",
+      "intent": "audio",
+      "tool": "premiere",
+      "title": "Cómo quitar el ruido de fondo y el eco de un video en Premiere Pro",
+      "slug": "como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-en-premiere-pro",
+      "keyword": "quitar ruido de fondo video premiere",
+      "score": 56,
+      "google": 3,
+      "youtube": 0,
+      "queries": [
+        "quitar ruido de fondo video premiere",
+        "como quitar el eco de un video en premiere",
+        "como quitar ruido de fondo de un video premiere"
+      ]
+    },
+    {
+      "lang": "vi",
+      "intent": "captions",
+      "tool": "capcut",
+      "title": "Cách thêm phụ đề chạy theo từng chữ cho video trên CapCut",
+      "slug": "cach-them-phu-de-chay-theo-tung-chu-cho-video-tren-capcut",
+      "keyword": "tạo phụ đề tự động video capcut",
+      "score": 56,
+      "google": 3,
+      "youtube": 0,
+      "queries": [
+        "tạo phụ đề tự động video capcut",
+        "cách tạo phụ đề tự động cho video capcut",
+        "cách tạo phụ đề tự động cho video trên capcut"
+      ]
+    },
+    {
+      "lang": "vi",
+      "intent": "silence",
+      "tool": "capcut",
+      "title": "Cách cắt khoảng lặng và đoạn ngập ngừng trong video trên CapCut",
+      "slug": "cach-cat-khoang-lang-va-doan-ngap-ngung-trong-video-tren-capcut",
+      "keyword": "cắt khoảng lặng trong capcut",
+      "score": 56,
+      "google": 2,
+      "youtube": 2,
+      "queries": [
+        "cắt khoảng lặng trong capcut",
+        "cách cắt khoảng lặng trong capcut"
+      ]
+    },
+    {
+      "lang": "en",
+      "intent": "captions",
+      "tool": null,
+      "title": "How to Add Word-by-Word Captions to a Talking Video",
+      "slug": "how-to-add-word-by-word-captions-to-a-talking-video",
+      "keyword": "word by word captions",
+      "score": 54,
+      "google": 4,
+      "youtube": 0,
+      "queries": [
+        "word by word captions",
+        "how to use captions in word",
+        "how to create a caption in word",
+        "how to add word by word captions"
+      ]
+    },
+    {
+      "lang": "es",
+      "intent": "captions",
+      "tool": "free",
+      "title": "Cómo poner subtítulos palabra por palabra a un video hablado gratis",
+      "slug": "como-poner-subtitulos-palabra-por-palabra-a-un-video-hablado-gratis",
+      "keyword": "subtitulos automaticos video gratis",
+      "score": 54,
+      "google": 4,
+      "youtube": 0,
+      "queries": [
+        "subtitulos automaticos video gratis",
+        "subtitulos automaticos video online gratis",
+        "como poner subtitulos automaticos a un video gratis",
+        "poner subtitulos automaticos a un video gratis sin marca de agua"
       ]
     }
   ]

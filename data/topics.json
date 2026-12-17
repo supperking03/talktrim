@@ -288,5 +288,15 @@
     "keyword": "remove echo from video ai",
     "score": 78,
     "date": "2026-12-17"
+  },
+  {
+    "lang": "en",
+    "slug": "how-to-cut-silences-and-long-pauses-from-a-video-for-free",
+    "intent": "silence",
+    "tool": "free",
+    "title": "How to Cut Silences and Long Pauses from a Video for free",
+    "keyword": "cut silence from video free",
+    "score": 66,
+    "date": "2026-12-17"
   }
 ]
