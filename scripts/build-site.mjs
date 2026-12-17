@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-import { APP_STORE_URL, BRAND, COPY, HREFLANG, LANG_NAME, LANGS, LOCALE, SITE, TOOLS, guideTitle } from './lib/content.mjs';
+import { APP_STORE_ID, APP_STORE_URL, BRAND, COPY, HREFLANG, LANG_NAME, LANGS, LOCALE, SITE, TOOLS, guideTitle } from './lib/content.mjs';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const topics = JSON.parse(fs.readFileSync(path.join(root, 'data/topics.json'), 'utf8'));
@@ -279,6 +279,7 @@ function head({ lang, title, desc, url, type = 'website', ld = [], alternates = 
 <meta charset="utf-8">
 ${GTM_HEAD}
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=${APP_STORE_ID}">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -682,6 +683,7 @@ function llms() {
     '',
     '## App',
     '- Platform: iPhone (iOS). No Android version.',
+    `- Download: ${APP_STORE_URL}`,
     '- What it does: cuts silences, filler words (um, uh) and stumbles (false starts, repeated words) from talking videos in one tap; edit by text (tap a word to restore it); studio sound (noise and echo removal, clearer voice, even volume, natural pace); word-by-word auto captions; smooth cuts (short dissolve).',
     '- Privacy: the speech model runs on the iPhone; videos are never uploaded.',
     '- Languages: hears 99 languages; filler words tuned for English and Spanish.',

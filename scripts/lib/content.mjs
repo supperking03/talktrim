@@ -5,8 +5,9 @@
 
 export const SITE = 'https://talk-trim.com';
 export const BRAND = 'TalkTrim';
-/** Set once the app is live; until then the store button says "coming soon". */
-export const APP_STORE_URL = '';
+/** The app's App Store id; the link without a country opens each visitor's own store. */
+export const APP_STORE_ID = '6847702633';
+export const APP_STORE_URL = `https://apps.apple.com/app/id${APP_STORE_ID}`;
 /** English leads (the x-default and the root), then the other markets. */
 export const LANGS = ['en', 'es', 'vi'];
 export const LOCALE = { en: 'en_US', es: 'es_ES', vi: 'vi_VN' };

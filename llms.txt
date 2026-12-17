@@ -4,6 +4,7 @@
 
 ## App
 - Platform: iPhone (iOS). No Android version.
+- Download: https://apps.apple.com/app/id6847702633
 - What it does: cuts silences, filler words (um, uh) and stumbles (false starts, repeated words) from talking videos in one tap; edit by text (tap a word to restore it); studio sound (noise and echo removal, clearer voice, even volume, natural pace); word-by-word auto captions; smooth cuts (short dissolve).
 - Privacy: the speech model runs on the iPhone; videos are never uploaded.
 - Languages: hears 99 languages; filler words tuned for English and Spanish.
