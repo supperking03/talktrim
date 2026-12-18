@@ -17,6 +17,7 @@
 - [Privacy Policy](https://talk-trim.com/privacy/)
 
 ## Guides
+- [How to Cut Silences and Long Pauses from a Video with AI](https://talk-trim.com/en/guides/how-to-cut-silences-and-long-pauses-from-a-video-with-ai.html)
 - [How to Remove Background Noise and Echo from a Video for free](https://talk-trim.com/en/guides/how-to-remove-background-noise-and-echo-from-a-video-for-free.html)
 - [How to Remove Background Noise and Echo from a Video with AI](https://talk-trim.com/en/guides/how-to-remove-background-noise-and-echo-from-a-video-with-ai.html)
 - [How to Cut Silences and Long Pauses from a Video for free](https://talk-trim.com/en/guides/how-to-cut-silences-and-long-pauses-from-a-video-for-free.html)

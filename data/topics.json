@@ -298,5 +298,15 @@
     "keyword": "cut silence from video free",
     "score": 66,
     "date": "2026-12-17"
+  },
+  {
+    "lang": "en",
+    "slug": "how-to-cut-silences-and-long-pauses-from-a-video-with-ai",
+    "intent": "silence",
+    "tool": "ai",
+    "title": "How to Cut Silences and Long Pauses from a Video with AI",
+    "keyword": "auto cut silence video free",
+    "score": 66,
+    "date": "2026-12-18"
   }
 ]

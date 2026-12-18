@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-18",
+  "asked": 253,
+  "failed": 0,
+  "candidates": [
+    {
+      "lang": "en",
+      "intent": "silence",
+      "tool": "ai",
+      "title": "How to Cut Silences and Long Pauses from a Video with AI",
+      "slug": "how-to-cut-silences-and-long-pauses-from-a-video-with-ai",
+      "keyword": "auto cut silence video free",
+      "score": 66,
+      "google": 6,
+      "youtube": 0,
+      "queries": [
+        "auto cut silence video free",
+        "remove pauses from video ai",
+        "remove silence from video ai",
+        "automatically remove silence from video free",
+        "how to remove silence from a video automatically",
+        "automatically remove silence from video free online"
+      ]
+    },
+    {
+      "lang": "en",
+      "intent": "jumpcut",
+      "tool": "ai",
+      "title": "How to Make Jump Cuts in a Talking Video with AI",
+      "slug": "how-to-make-jump-cuts-in-a-talking-video-with-ai",
+      "keyword": "auto jump cut",
+      "score": 60,
+      "google": 5,
+      "youtube": 0,
+      "queries": [
+        "auto jump cut",
+        "auto jump cut ai",
+        "automatic jump cuts",
+        "auto jump cut editor",
+        "automatic jump cut video"
+      ]
+    },
+    {
+      "lang": "en",
+      "intent": "filler",
+      "tool": "premiere",
+      "title": "How to Remove Filler Words (Um, Uh) from a Video in Premiere Pro",
+      "slug": "how-to-remove-filler-words-um-uh-from-a-video-in-premiere-pro",
+      "keyword": "remove filler words from video premiere pro",
+      "score": 59,
+      "google": 1,
+      "youtube": 5,
+      "queries": [
+        "remove filler words from video premiere pro"
+      ]
+    },
+    {
+      "lang": "es",
+      "intent": "silence",
+      "tool": "capcut",
+      "title": "Cómo cortar los silencios y las pausas largas de un video en CapCut",
+      "slug": "como-cortar-los-silencios-y-las-pausas-largas-de-un-video-en-capcut",
+      "keyword": "como quitar los silencios de un video en capcut",
+      "score": 59,
+      "google": 1,
+      "youtube": 14,
+      "queries": [
+        "como quitar los silencios de un video en capcut"
+      ]
+    },
+    {
+      "lang": "vi",
+      "intent": "silence",
+      "tool": "capcut",
+      "title": "Cách cắt khoảng lặng và đoạn ngập ngừng trong video trên CapCut",
+      "slug": "cach-cat-khoang-lang-va-doan-ngap-ngung-trong-video-tren-capcut",
+      "keyword": "cắt khoảng lặng trong capcut",
+      "score": 59,
+      "google": 2,
+      "youtube": 3,
+      "queries": [
+        "cắt khoảng lặng trong capcut",
+        "cách cắt khoảng lặng trong capcut"
+      ]
+    },
+    {
+      "lang": "en",
+      "intent": "silence",
+      "tool": "premiere",
+      "title": "How to Cut Silences and Long Pauses from a Video in Premiere Pro",
+      "slug": "how-to-cut-silences-and-long-pauses-from-a-video-in-premiere-pro",
+      "keyword": "remove pauses from video premiere pro",
+      "score": 56,
+      "google": 3,
+      "youtube": 0,
+      "queries": [
+        "remove pauses from video premiere pro",
+        "remove silence from video premiere pro",
+        "how to remove silence from video in premiere pro"
+      ]
+    },
+    {
+      "lang": "en",
+      "intent": "audio",
+      "tool": "premiere",
+      "title": "How to Remove Background Noise and Echo from a Video in Premiere Pro",
+      "slug": "how-to-remove-background-noise-and-echo-from-a-video-in-premiere-pro",
+      "keyword": "remove echo from video premiere pro",
+      "score": 56,
+      "google": 3,
+      "youtube": 0,
+      "queries": [
+        "remove echo from video premiere pro",
+        "how to remove echo from video in premiere pro",
+        "how to remove background noise from video in premiere pro"
+      ]
+    },
+    {
+      "lang": "en",
+      "intent": "audio",
+      "tool": "davinci",
+      "title": "How to Remove Background Noise and Echo from a Video in DaVinci Resolve",
+      "slug": "how-to-remove-background-noise-and-echo-from-a-video-in-davinci-resolve",
+      "keyword": "remove echo from video davinci resolve",
+      "score": 56,
+      "google": 3,
+      "youtube": 0,
+      "queries": [
+        "remove echo from video davinci resolve",
+        "how to remove echo from video in davinci resolve",
+        "how to remove background noise from video davinci resolve"
+      ]
+    },
+    {
+      "lang": "es",
+      "intent": "captions",
+      "tool": "premiere",
+      "title": "Cómo poner subtítulos palabra por palabra a un video hablado en Premiere Pro",
+      "slug": "como-poner-subtitulos-palabra-por-palabra-a-un-video-hablado-en-premiere-pro",
+      "keyword": "subtitulos palabra por palabra premiere",
+      "score": 56,
+      "google": 3,
+      "youtube": 0,
+      "queries": [
+        "subtitulos palabra por palabra premiere",
+        "como hacer subtitulos palabra por palabra en premiere",
+        "como poner subtitulos automaticos a un video en premiere"
+      ]
+    },
+    {
+      "lang": "es",
+      "intent": "audio",
+      "tool": "premiere",
+      "title": "Cómo quitar el ruido de fondo y el eco de un video en Premiere Pro",
+      "slug": "como-quitar-el-ruido-de-fondo-y-el-eco-de-un-video-en-premiere-pro",
+      "keyword": "quitar ruido de fondo video premiere",
+      "score": 56,
+      "google": 3,
+      "youtube": 0,
+      "queries": [
+        "quitar ruido de fondo video premiere",
+        "como quitar el eco de un video en premiere",
+        "como quitar ruido de fondo de un video premiere"
+      ]
+    },
+    {
+      "lang": "vi",
+      "intent": "captions",
+      "tool": "capcut",
+      "title": "Cách thêm phụ đề chạy theo từng chữ cho video trên CapCut",
+      "slug": "cach-them-phu-de-chay-theo-tung-chu-cho-video-tren-capcut",
+      "keyword": "tạo phụ đề tự động video capcut",
+      "score": 56,
+      "google": 3,
+      "youtube": 0,
+      "queries": [
+        "tạo phụ đề tự động video capcut",
+        "cách tạo phụ đề tự động cho video capcut",
+        "cách tạo phụ đề tự động cho video trên capcut"
+      ]
+    },
+    {
+      "lang": "en",
+      "intent": "captions",
+      "tool": null,
+      "title": "How to Add Word-by-Word Captions to a Talking Video",
+      "slug": "how-to-add-word-by-word-captions-to-a-talking-video",
+      "keyword": "word by word captions",
+      "score": 54,
+      "google": 4,
+      "youtube": 0,
+      "queries": [
+        "word by word captions",
+        "how to use captions in word",
+        "how to create a caption in word",
+        "how to add word by word captions"
+      ]
+    }
+  ]
+}
